@@ -21,8 +21,50 @@
   "url": "https://news.metal.com/newscontent/TH5JR6E3542AC4FCTBPCONB6WGGMF5STVPPRQQA-smm-ess-flash-nlc-india-invites-bids-for-standalone-battery-storage-project-in-haryana-deadline-january-11-2027"
  },
  {
+  "market": "India",
+  "event": "Standalone Battery Storage Project Bids Deadline",
+  "date": "2027-01-11",
+  "type": "Bid deadline",
+  "url": "https://news.metal.com/newscontent/TH5JR6E3542AC4FCTBPCONB6WGGMF5STVPPRQQA-smm-ess-flash-nlc-india-invites-bids-for-standalone-battery-storage-project-in-haryana-deadline-january-11-2027"
+ },
+ {
+  "market": "India",
+  "event": "Second Tender Bid Submission for Grid-Connected Solar Projects",
+  "date": "2027-02-03",
+  "type": "Bid deadline",
+  "url": "https://www.mercomindia.com/daily-news-wrap-up-indias-top-battery-energy-storage-tenders-in-2026"
+ },
+ {
+  "market": "India",
+  "event": "First Tender Bid Submission for Grid-Connected Solar Projects",
+  "date": "2027-02-04",
+  "type": "Bid deadline",
+  "url": "https://www.mercomindia.com/daily-news-wrap-up-indias-top-battery-energy-storage-tenders-in-2026"
+ },
+ {
+  "market": "India",
+  "event": "Second Tender Bid Opening for Grid-Connected Solar Projects",
+  "date": "2027-02-05",
+  "type": "Other",
+  "url": "https://www.mercomindia.com/daily-news-wrap-up-indias-top-battery-energy-storage-tenders-in-2026"
+ },
+ {
+  "market": "India",
+  "event": "First Tender Bid Opening for Grid-Connected Solar Projects",
+  "date": "2027-02-08",
+  "type": "Other",
+  "url": "https://www.mercomindia.com/daily-news-wrap-up-indias-top-battery-energy-storage-tenders-in-2026"
+ },
+ {
   "market": "Bangladesh",
   "event": "BPDB 442 MW solar-plus-battery-storage EPC tender bid submission deadline",
+  "date": "2027-02-16",
+  "type": "Bid deadline",
+  "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
+ },
+ {
+  "market": "Bangladesh",
+  "event": "EPC Tender for 442 MW Solar-Plus-Storage Project Bid Submission",
   "date": "2027-02-16",
   "type": "Bid deadline",
   "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
@@ -40,5 +82,12 @@
   "date": "2027-04-30",
   "type": "Auction",
   "url": "https://www.infomoney.com.br/economia/aneel-inclui-baterias-no-leilao-de-transmissao-de-2027/"
+ },
+ {
+  "market": "Italy",
+  "event": "Capacity Market Auction Adjustment",
+  "date": "2027-06-30",
+  "type": "Auction",
+  "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/"
  }
 ]
