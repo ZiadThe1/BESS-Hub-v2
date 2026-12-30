@@ -1,0 +1,180 @@
+[
+ {
+  "country": "Italy",
+  "checked": "2026-12-29",
+  "procurement": "MACSE: Terna 15-year contracts. Second auction (24 Nov 2026) awarded about 16 GWh for 2029 at an average EUR 11,382/MWh-year, 12% below the first. About 43 GWh was bid. Enel Produzione took about 46%. A capacity market also exists. The capacity market auction for 2028 (21-22 Dec 2026) contracted 12 GW of batteries (4.5 GW de-rated).",
+  "revenue": "MACSE, capacity market, bilateral tolling (e.g. Zelestra with Statkraft) and merchant.",
+  "operation": "MACSE assets must offer nearly all their capacity, leaving little merchant room.",
+  "ancillary": "To verify: check Terna's TIDE dispatch rules for battery eligibility and payment.",
+  "watch": "Delivery of contracted projects, southern price pressure and alignment of capacity obligations with tolls.",
+  "services": "Consulting: merchant and tolling revenue cases for projects that missed MACSE. Software: bid and dispatch optimisation.",
+  "sources": [
+   "https://www.energy-storage.news/italys-second-macse-auction-clears-12-lower-than-first-enel-bw-ess-a2a-and-field-among-winners/",
+   "https://www.pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction/",
+   "https://voiceofrenewables.com/italy-macse-battery-storage-auction-results-2029/",
+   "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market"
+  ]
+ },
+ {
+  "country": "Germany",
+  "checked": "2026-12-30",
+  "procurement": "Mainly market-driven. TSO grid capacity is allocated in cycles against readiness criteria.",
+  "revenue": "Wholesale arbitrage, FCR and aFRR reserves, tolling and swaps.",
+  "operation": "Grid fees (AgNes, GBK-25-01-1#3, adopted 22 Dec 2026): replaces current rules from 1 Jan 2029. Standalone BESS pays a capacity-based fee (expected EUR 4-7/kW-year) on contracted withdrawal capacity, with no energy-based grid fee. Exemption requires binding orders (>=50% of investment) by 31 Dec 2026 (evidence to grid operator by 31 Mar 2027) and commissioning by 4 Aug 2029; dynamic fees follow 2030-2033.",
+  "ancillary": "Batteries can provide FCR (primary) and aFRR (secondary) reserve.",
+  "watch": "AgNes implementation & dynamic fees (2030-2033); 31 Mar 2027 proof-of-FID deadline; inertia market; capacity mechanism.",
+  "services": "Consulting: FID timing, grid-fee and connection due diligence. Software: multi-market revenue stacking.",
+  "sources": [
+   "https://www.lexology.com/library/detail.aspx?g=a0f72570-3a05-4ac7-94bf-5afe10ef46bf",
+   "https://www.hsfkramer.com/notes/energy/2026-posts/german-grid-fee-reform-for-bess-bnetza-preserves-grand-fathering-protection-and-unveils-future-framework",
+   "https://www.rabobank.com/knowledge/d011485293-backup-power-for-europe-part-5-revenue-potential-in-the-german-bess-market"
+  ]
+ },
+ {
+  "country": "Brazil",
+  "checked": "2026-12-29",
+  "procurement": "LRCAP storage auctions, 2 and 4 Dec 2026: about 3 GW in 93 projects. First round had a local-content rule. Results were provisional pending ANEEL qualification.",
+  "revenue": "Fixed capacity revenue for 15 years, averaging BRL 817,000/MW-year (local content) and BRL 738,000 (open). Revenue outside the contract is banned.",
+  "operation": "Four-hour storage. Availability contract.",
+  "ancillary": "No extra revenue for auctioned assets under the current contract.",
+  "watch": "Who pays the capacity charge (ANEEL consultation 37/2026, Bill PL 3,716/2026).",
+  "services": "Consulting: qualification, local content and availability compliance. Software: availability and degradation management.",
+  "sources": [
+   "https://www.ess-news.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/",
+   "https://www.pv-magazine.com/2026/12/07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/",
+   "https://www.greener.com.br/en/insights/armazenamento-precisa-de-mercado-para-ir-alem-do-contrato-de-potencia"
+  ]
+ },
+ {
+  "country": "United Kingdom",
+  "checked": "2026-12-29",
+  "procurement": "Great Britain: mainly market-driven, plus a Capacity Market. Long-duration storage has a cap and floor scheme: Ofgem approved 16 projects (7,645 MW) on 4 Dec 2026, on 25-year terms.",
+  "revenue": "Merchant stacking, Capacity Market, tolls and revenue floors. Modo Energy's merchant index ranged from GBP 41,000 to 99,000 per MW-year in Jan-Sep 2026.",
+  "operation": "Projects trade in wholesale markets and the Balancing Mechanism. Grid connection queue reform affects timing.",
+  "ancillary": "Frequency response and Balancing Mechanism. Frequency response is a much smaller share of revenue than in 2020-2022.",
+  "watch": "Effect of long-duration floors on price spreads for 2 h and 4 h batteries.",
+  "services": "Consulting: toll versus floor versus merchant comparison. Software: revenue stacking and benchmarking.",
+  "sources": [
+   "https://energystorageworldforum.substack.com/p/how-long-will-todays-price-spikes",
+   "https://a115.co.uk/battery-storage-revenues/",
+   "https://therewnewableguru.substack.com/p/britains-battery-winter"
+  ]
+ },
+ {
+  "country": "Australia",
+  "checked": "2026-12-29",
+  "procurement": "Capacity Investment Scheme (CIS) tenders, plus NSW LTESA tenders. CIS Tender 9 (2 Dec 2026) included more than 1.6 GW / 6.5 GWh of storage.",
+  "revenue": "Energy arbitrage, FCAS and government underwriting contracts (CIS, LTESA).",
+  "operation": "National Electricity Market with 5-minute settlement.",
+  "ancillary": "FCAS markets, now saturated: NEMPulse estimates FCAS at about 3% of 2026 fleet market revenue against 96% for arbitrage.",
+  "watch": "Next CIS tender results and falling revenue per MW.",
+  "services": "Consulting: CIS bid support. Software: arbitrage forecasting and dispatch.",
+  "sources": [
+   "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme/closed-cis-tenders",
+   "https://www.ess-news.com/2026/12/02/australia-awards-6-5-gwh-of-storage-in-cis-tender/",
+   "https://nempulse.com.au/insights/nem-battery-fleet-wrap-y2026"
+  ]
+ },
+ {
+  "country": "Saudi Arabia",
+  "checked": "2026-12-29",
+  "procurement": "SPPC tenders, build-own-operate. Group 1: 2 GW / 8 GWh signed Aug 2026. Group 2: 3 GW / 12 GWh with 27 prequalified bidders.",
+  "revenue": "Storage services agreements with SPPC (15 years in Group 1). Payment is for availability, not energy sales.",
+  "operation": "Standalone four-hour sites of 500 MW / 2,000 MWh. Gotion supplies the ACWA-led consortium's 6 GWh.",
+  "ancillary": "To verify: grid code and ancillary requirements in the tender documents.",
+  "watch": "Group 2 awards.",
+  "services": "Consulting: bid sizing, degradation and augmentation plans. Software: availability monitoring.",
+  "sources": [
+   "https://taiyangnews.info/storage/saudi-arabia-awards-8-gwh-battery-storage-projects",
+   "https://www.energy-storage.news/gotion-to-supply-6gwh-of-battery-storage-for-saudi-arabias-first-utility-scale-bess-tender/",
+   "https://terrawatt.news/13-saudi-bess-tender"
+  ]
+ },
+ {
+  "country": "Egypt",
+  "checked": "2026-12-29",
+  "procurement": "Agreements with the state transmission company EETC. The ministry's 2026-2029 strategy envisages 14.32 GWh; 1.1 GWh was operating in Dec 2026.",
+  "revenue": "20-year capacity purchase agreements (standalone) and solar-plus-storage PPAs. AMEA Power's 750 MW / 1,500 MWh standalone pair is due May 2027.",
+  "operation": "Standalone batteries store surplus renewable power and release it at the evening peak.",
+  "ancillary": "To verify: no separate ancillary market was found in the sources.",
+  "watch": "EETC payment performance, currency risk and local battery manufacturing.",
+  "services": "Consulting: capacity agreement bankability and sizing. Software: availability and performance reporting.",
+  "sources": [
+   "https://theenergyyear.com/news/amea-power-secures-326-million-for-egypts-first-standalone-battery-storage-projects/",
+   "https://tahanikarrar.substack.com/p/gulf-capital-is-moving-from-solar",
+   "https://enterpriseam.com/egypt/2026/12/16/egypts-first-standalone-batteries-get-usd-326-mn-from-ebrd-led-syndicate/"
+  ]
+ },
+ {
+  "country": "India",
+  "checked": "2026-12-30",
+  "procurement": "Reverse auctions, with viability gap funding (VGF). A INR 14,500 crore VGF scheme approved in November 2026 carries domestic content conditions.",
+  "revenue": "Capacity-style monthly payments per MW. Most tenders restrict other revenue.",
+  "operation": "Standalone projects dominate. IEEFA finds nearly 80% of assessed projects face viability risks as tariffs fell over 60% in about two years.",
+  "ancillary": "Ancillary services have limited market access for batteries today.",
+  "watch": "Tender design, revenue stacking permissions and delivery of awarded projects.",
+  "services": "Consulting: bid viability and financing. Software: cycling and degradation management.",
+  "sources": [
+   "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects",
+   "https://ieefa.org/resources/indias-battery-storage-auctions-need-bids-can-deliver",
+   "https://www.businessworld.in/article/india-s-battery-storage-boom-in-2026-runs-into-execution-hurdles-637776"
+  ]
+ },
+ {
+  "country": "Chile",
+  "checked": "2026-12-30",
+  "procurement": "Mainly developer-led, with no central storage auction found in the sources.",
+  "revenue": "Energy arbitrage and capacity payments, which storage has been eligible for under 2024 rules.",
+  "operation": "Batteries shift surplus solar to the evening and are reducing curtailment.",
+  "ancillary": "To verify: ancillary service revenue.",
+  "watch": "Shrinking revenues as storage grows; rules on arbitrage payments.",
+  "services": "Consulting: revenue and cannibalisation studies. Software: dispatch optimisation.",
+  "sources": [
+   "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2901616-chile-energy-storage-soars-despite-profit-worries",
+   "https://www.energy-storage.news/bess-already-reducing-curtailment-in-chile-says-acera-in-construction-projects-to-triple-capacity/"
+  ]
+ },
+ {
+  "country": "Spain",
+  "checked": "2026-12-30",
+  "procurement": "Capacity market under Order TED/966/2026, in force since 18 Sep 2026, with contracts up to 15 years for new storage. First auction not yet called.",
+  "revenue": "Wholesale trading, secondary and tertiary reserve, tolls and future capacity payments. Arup estimates the capacity market at about 10% of income.",
+  "operation": "Only a small amount of storage is in service against a large permitted pipeline.",
+  "ancillary": "Secondary and tertiary reserve; secondary regulation can only absorb limited capacity.",
+  "watch": "First capacity auction, grid access and revenue cannibalisation.",
+  "services": "Consulting: capacity auction and hybridisation studies. Software: revenue stacking.",
+  "sources": [
+   "https://www.energy-storage.news/how-a-spanish-battery-makes-money-today-and-what-lenders-will-finance-tomorrow/",
+   "https://www.ess-news.com/2026/11/27/spains-capacity-market-alone-wont-make-batteries-bankable-arup-warns/",
+   "https://www.dlapiper.com/en/insights/publications/2026/09/espana-pone-en-marcha-su-nuevo-mercado-de-capacidad"
+  ]
+ },
+ {
+  "country": "ERCOT (Texas)",
+  "checked": "2026-12-30",
+  "procurement": "No capacity market: projects rely on the market and bilateral contracts.",
+  "revenue": "Energy arbitrage, ancillary services, scarcity pricing and some tolling.",
+  "operation": "Real-time co-optimisation went live in December 2025.",
+  "ancillary": "ECRS, RRS and Regulation. Saturated, with much lower revenue per MW.",
+  "watch": "Ancillary saturation and growth in large loads.",
+  "services": "Consulting: merchant and toll cases. Software: real-time bidding.",
+  "sources": [
+   "https://modoenergy.com/research/en/battery-storage-us-electricity-markets",
+   "https://www.pv-magazine.com/2026/01/22/grid-scale-battery-economics-diverge-in-texas-and-california/"
+  ]
+ },
+ {
+  "country": "CAISO (California)",
+  "checked": "2026-12-30",
+  "procurement": "Bilateral Resource Adequacy (RA) contracts.",
+  "revenue": "RA provides over half of revenue for most batteries (Modo Energy), plus energy arbitrage.",
+  "operation": "Slice-of-Day rules change how RA value is earned.",
+  "ancillary": "Saturated; most batteries have moved to energy arbitrage.",
+  "watch": "RA pricing and weak merchant revenue.",
+  "services": "Consulting: RA contracting. Software: day-ahead and real-time optimisation.",
+  "sources": [
+   "https://modoenergy.com/research/en/caiso-battery-storage-2026-things-to-watch",
+   "https://www.caiso.com/documents/2025-special-report-on-battery-storage-oct-28-2026.pdf"
+  ]
+ }
+]

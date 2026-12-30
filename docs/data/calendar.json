@@ -1,0 +1,44 @@
+[
+ {
+  "market": "India",
+  "event": "REIL floating solar and energy storage consultancy tender bid submission deadline",
+  "date": "2027-01-05",
+  "type": "Bid deadline",
+  "url": "https://www.mvapulse.com/reil-floating-solar-and-storage-consultancy-tender-bihar/"
+ },
+ {
+  "market": "India",
+  "event": "NLC India Haryana standalone BESS tender bid submission deadline",
+  "date": "2027-01-11",
+  "type": "Bid deadline",
+  "url": "https://www.mvapulse.com/nlc-india-bids-invited-for-haryana-battery-storage-project/"
+ },
+ {
+  "market": "India",
+  "event": "NLC India Haryana standalone battery storage project bid deadline",
+  "date": "2027-01-11",
+  "type": "Bid deadline",
+  "url": "https://news.metal.com/newscontent/TH5JR6E3542AC4FCTBPCONB6WGGMF5STVPPRQQA-smm-ess-flash-nlc-india-invites-bids-for-standalone-battery-storage-project-in-haryana-deadline-january-11-2027"
+ },
+ {
+  "market": "Bangladesh",
+  "event": "BPDB 442 MW solar-plus-battery-storage EPC tender bid submission deadline",
+  "date": "2027-02-16",
+  "type": "Bid deadline",
+  "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
+ },
+ {
+  "market": "Brasil",
+  "event": "Leilão de Transmissão nº 1/2027",
+  "date": "2027-04-30",
+  "type": "Auction",
+  "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
+ },
+ {
+  "market": "Brasil",
+  "event": "Primeiro leilão de transmissão de 2027",
+  "date": "2027-04-30",
+  "type": "Auction",
+  "url": "https://www.infomoney.com.br/economia/aneel-inclui-baterias-no-leilao-de-transmissao-de-2027/"
+ }
+]

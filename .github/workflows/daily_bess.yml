@@ -1,0 +1,94 @@
+name: Daily BESS scan
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: bess-scan
+  cancel-in-progress: false
+
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  ENABLE_GROQ: ${{ vars.ENABLE_GROQ || '1' }}
+  BACKFILL_BATCHES: ${{ vars.BACKFILL_BATCHES || '2' }}
+  BACKFILL_SIZE: ${{ vars.BACKFILL_SIZE || '25' }}
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - id: gate
+        run: python src/gate.py >> "$GITHUB_OUTPUT"
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+      - if: steps.gate.outputs.mode != 'none'
+        run: pip install -r requirements.txt
+      - name: Daily collection & extraction
+        if: steps.gate.outputs.mode == 'daily'
+        continue-on-error: true
+        run: python src/main.py
+      - name: Deep full-article pass
+        if: steps.gate.outputs.mode == 'daily'
+        continue-on-error: true
+        run: python src/deep.py 2
+      - name: Enrich missing financials
+        if: steps.gate.outputs.mode == 'daily'
+        continue-on-error: true
+        run: python src/enrich.py 2
+      - name: Regulatory radar (no AI quota)
+        if: steps.gate.outputs.mode == 'daily'
+        continue-on-error: true
+        run: python src/radar.py
+      - name: European spreads & tender calendar
+        if: steps.gate.outputs.mode == 'daily'
+        continue-on-error: true
+        run: python src/extras.py
+      - name: Historical backfill slice
+        if: steps.gate.outputs.mode != 'none'
+        continue-on-error: true
+        run: python src/backfill.py
+      - name: AI cross-check
+        if: steps.gate.outputs.mode == 'daily'
+        continue-on-error: true
+        run: python src/verify.py 25
+      - name: Commit & push updated docs/
+        if: steps.gate.outputs.mode != 'none'
+        run: |
+          git config user.name "bess-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs
+          if ! git diff --cached --quiet; then
+            git commit -m "BESS scan $(date -u +%Y-%m-%d)"
+            if git pull --rebase --autostash origin main; then
+              git push origin main
+            else
+              git rebase --abort || true
+              echo "WARNING: rebase conflict; skipped push for this run."
+            fi
+          else
+            echo "No changes to commit."
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v5
