@@ -43,6 +43,13 @@
  },
  {
   "market": "India",
+  "event": "Bid deadline for NLC India standalone battery storage project in Haryana",
+  "date": "2027-01-11",
+  "type": "Bid deadline",
+  "url": "https://news.metal.com/newscontent/TH5JR6E3542AC4FCTBPCONB6WGGMF5STVPPRQQA-smm-ess-flash-nlc-india-invites-bids-for-standalone-battery-storage-project-in-haryana-deadline-january-11-2027"
+ },
+ {
+  "market": "India",
   "event": "Bid submission deadline for MPPMCL standalone BESS tender with VGF",
   "date": "2027-01-20",
   "type": "Bid deadline",
@@ -105,6 +112,20 @@
   "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
  },
  {
+  "market": "Bangladesh",
+  "event": "Bid submission deadline for BPDB 442 MW solar-plus-storage EPC tender",
+  "date": "2027-02-16",
+  "type": "Bid deadline",
+  "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
+ },
+ {
+  "market": "Mexico",
+  "event": "Registration deadline for strategic storage call",
+  "date": "2027-03-01",
+  "type": "Bid deadline",
+  "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/amrica-latina-acelera-el-almacenamiento-con-bateras-brasil-subasta-en-diciembre-y-mxico-extiende-su---364883"
+ },
+ {
   "market": "Brasil",
   "event": "Leilão de Transmissão nº 1/2027",
   "date": "2027-04-30",
@@ -128,6 +149,13 @@
  {
   "market": "Brazil",
   "event": "Leilão de Transmissão nº 1/2027 (Lote 5 - armazenamento por baterias)",
+  "date": "2027-04-30",
+  "type": "Auction",
+  "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
+ },
+ {
+  "market": "Brazil",
+  "event": "Transmission Auction No. 1/2027 featuring first battery energy storage system",
   "date": "2027-04-30",
   "type": "Auction",
   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
