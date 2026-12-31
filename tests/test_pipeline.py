@@ -115,7 +115,8 @@ class TestDedupe(unittest.TestCase):
         rows = json.loads((ROOT / "docs/data/projects.json").read_text(encoding="utf-8"))
         expected = set(dedupe.SCHEMA_KEYS)
         for r in rows:
-            self.assertEqual(set(r.keys()), expected)
+            checks = {"extracted_by", "verify_status", "verified_by", "disputed", "verified_on"}  # optional
+            self.assertEqual(set(r.keys()) - checks, expected - checks)
             self.assertLess(r["mwh"] or 0, 1_000_000)
 
 

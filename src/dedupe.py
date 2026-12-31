@@ -391,8 +391,12 @@ def tidy(row, stats: dict | None = None):
 
     return row
 
+CHECK_KEYS = ["extracted_by", "verify_status", "verified_by", "disputed", "verified_on"]
+
 def fix(row, stats: dict | None = None):
     row = dict(row)
+    if row.get("record_scope") == "Auction Total":
+        row["record_scope"] = "Portfolio / Auction Total"
     headline = row.get("headline") or ""
     for text, change in FIXES.items():
         if text in headline:
@@ -418,7 +422,7 @@ def fix(row, stats: dict | None = None):
     forced_scope = next((chg["record_scope"] for txt, chg in FIXES.items() if txt in headline and "record_scope" in chg), None)
     row["record_scope"] = forced_scope or classify_scope(row)
     # Enforce uniform schema keys across every single record
-    return {k: row.get(k, None) for k in SCHEMA_KEYS}
+    return {k: row.get(k, None) for k in [*SCHEMA_KEYS, *(c for c in CHECK_KEYS if c not in SCHEMA_KEYS)]}
 
 def name_tokens(p):
     return words(p.get("project_name")) - FILLER - words(p.get("developer"))
@@ -450,12 +454,70 @@ def same(a, b):
     both_named = bool(na and nb)
     return all(countries) and shared and unsized and not both_named
 
+FACTORY_RE = re.compile(r"manufactur|gigafactory|factory|\b(bess|cell) plant\b", re.I)
+# Corrections for records where numbers were wrong (matched on headline text)
+CORRECTIONS = {
+    "173.7 MW battery project in California": {"mwh": None, "duration_hrs": None, "capex": None},
+    "128MWh DC-coupled BESS": {"mw": None, "duration_hrs": None, "project_name": None},
+    "Avantus signs 800MW/3.2GWh offtake": {"capex": None},
+    "Backed By 1,077 MW Battery": {"mw": None, "mwh": 1077.0},
+    "8.78 million tonnes": {"mw": None},
+    "1 GW Minya Solar": {"mw": None, "duration_hrs": None},
+    "1 GW/600 MWh solar-plus-storage": {"mw": None, "duration_hrs": None},
+    "of 12,230 MWh": {"record_scope": "Portfolio / Auction Total"},
+}
+STOP = set("a an the to of in on for and with its at by from as is battery storage energy bess project solar "
+           "mw mwh gw gwh power news first new system pv tech".split())
+
+def correct(row):
+    for text, change in CORRECTIONS.items():
+        if text in (row.get("headline") or ""):
+            row.update(change)
+    if FACTORY_RE.search(row.get("headline") or ""):
+        row["type"] = "Manufacturing"
+    return row
+
+def title_words(row):
+    title = re.sub(r"\s[-|]\s[^-|]+$", "", row.get("headline") or "")  # drop the outlet name
+    return words(title) - STOP
+
+def duplicate(a, b):
+    """Second, broader test: the same announcement or giant project reported again."""
+    if a["type"] != b["type"] or a.get("record_scope") != b.get("record_scope"):
+        return False
+    ca, cb = a.get("country"), b.get("country")
+    if ca and cb and ca != cb:
+        return False
+    for k in ("mw", "mwh"):
+        if a.get(k) and b.get(k) and abs(a[k] - b[k]) > 0.02 * max(a[k], b[k]):
+            return False
+    da, db = words(a.get("developer")) - GENERIC, words(b.get("developer")) - GENERIC
+    if da and db and not da & db:
+        return False
+    same_mwh = bool(a.get("mwh") and b.get("mwh"))
+    if same_mwh and a["mwh"] >= 3000 and ((ca and cb) or da & db):  # very few projects are this large
+        return True
+    ta, tb = title_words(a), title_words(b)
+    overlap = len(ta & tb) / len(ta | tb) if ta and tb else 0
+    return overlap >= (0.45 if same_mwh else 0.6)
+
+def collapse(rows, stats):
+    out = []
+    for row in rows:
+        match = next((p for p in out if duplicate(p, row)), None)
+        if match:
+            match.update({k: v for k, v in row.items() if match.get(k) is None})
+            stats["merged"] = stats.get("merged", 0) + 1
+        else:
+            out.append(row)
+    return out
+
 def merge(rows, drop_noise: bool = True, stats: dict | None = None):
     if stats is None:
         stats = {"dropped_noise": 0, "unit_fixes": 0, "merged": 0}
     out = []
     for raw in rows:
-        row = fix(raw, stats=stats)
+        row = correct(fix(raw, stats=stats))
         if drop_noise and is_noise(row):
             stats["dropped_noise"] = stats.get("dropped_noise", 0) + 1
             continue
@@ -498,7 +560,7 @@ def merge(rows, drop_noise: bool = True, stats: dict | None = None):
     for p in out:
         if p.get("developer"):
             p["developer"] = spelling.setdefault(p["developer"].lower(), p["developer"])
-    return out
+    return collapse(out, stats)
 
 if __name__ == "__main__":
     from main import excel

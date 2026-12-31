@@ -9,6 +9,7 @@ try{mine=JSON.parse(localStorage.getItem("bess-events"))||[];comment=localStorag
 const keep=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const picked=()=>document.querySelector("header select")?.value||"All markets";
 function upcoming(){
+  events.forEach(e=>{if(e.market==="Brasil")e.market="Brazil"});
   const today=iso(Date.now()),m=picked().split(" (")[0];
   return [...events,...mine].filter(e=>e.date>=today&&(picked()==="All markets"||(e.market+" "+e.event).toLowerCase().includes(m.toLowerCase()))).sort((a,b)=>a.date.localeCompare(b.date));
 }

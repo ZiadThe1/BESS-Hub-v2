@@ -93,7 +93,7 @@
  {
   "country": "Egypt",
   "checked": "2026-12-29",
-  "procurement": "Agreements with the state transmission company EETC. The ministry's 2026-2029 strategy envisages 14.32 GWh; 1.1 GWh was operating in Dec 2026.",
+  "procurement": "Agreements with the state transmission company EETC. Officials give different targets: 14.32 GWh by 2028, or 13.85 GWh by 2030. Operating capacity was about 500 MWh in late 2026 according to Enterprise; other sources say more.",
   "revenue": "20-year capacity purchase agreements (standalone) and solar-plus-storage PPAs. AMEA Power's 750 MW / 1,500 MWh standalone pair is due May 2027.",
   "operation": "Standalone batteries store surplus renewable power and release it at the evening peak.",
   "ancillary": "To verify: no separate ancillary market was found in the sources.",
@@ -102,7 +102,8 @@
   "sources": [
    "https://theenergyyear.com/news/amea-power-secures-326-million-for-egypts-first-standalone-battery-storage-projects/",
    "https://tahanikarrar.substack.com/p/gulf-capital-is-moving-from-solar",
-   "https://enterpriseam.com/egypt/2026/12/16/egypts-first-standalone-batteries-get-usd-326-mn-from-ebrd-led-syndicate/"
+   "https://enterpriseam.com/egypt/2026/12/16/egypts-first-standalone-batteries-get-usd-326-mn-from-ebrd-led-syndicate/",
+   "https://enterpriseam.com/egypt/goinggreens/2026-was-the-year-lenders-backed-battery-storage-at-gigawatt-hour-scale/"
   ]
  },
  {

@@ -1,5 +1,5 @@
 // Network-first service worker; always bypass cache for live JSON data
-const CACHE = "bess-v22";
+const CACHE = "bess-v23";
 
 self.addEventListener("install", () => self.skipWaiting());
 

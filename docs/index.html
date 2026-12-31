@@ -63,17 +63,19 @@ function csv(list){
 const views={
   Deals(v){
     const k=el("div","",v,"kpis");
-    const nonTender=scopedList(data).filter(p=>p.type!=="Tender"&&p.status!=="M&A");
-    const totalPort=data.filter(isPortfolio).length,totalMA=data.filter(p=>p.status==="M&A"&&(includePortfolios||!isPortfolio(p))).length;
-    const tot=x=>(nonTender.reduce((t,p)=>t+(Number(p[x])||0),0)/1000).toFixed(1);
-    [["Single-project GW",tot("mw")],["Single-project GWh",tot("mwh")],["Active deals",nonTender.length]].forEach(([l,n])=>{const c=el("div","",k);el("b",n,c);el("span",l,c)});
-    if(includePortfolios)k.querySelectorAll("span").forEach((sp,i)=>sp.textContent=["Reported GW","Reported GWh","Deals (incl. totals)"][i]);
-    el("small",`Excludes ${totalMA} M&A resale(s)${includePortfolios?"":` and ${totalPort} portfolio/national total(s)`} from KPI sums.`,v);
+    const note=el("small","",v);
+    const totals=shown=>{ // follows the market, search and region filters
+      const deals=shown.filter(p=>p.type!=="Tender"&&p.status!=="M&A");
+      const tot=x=>(deals.reduce((t,p)=>t+(Number(p[x])||0),0)/1000).toFixed(1);
+      k.replaceChildren();
+      [["Total GW",tot("mw")],["Total GWh",tot("mwh")],["Projects",deals.length]].forEach(([l,n])=>{const c=el("div","",k);el("b",n,c);el("span",l,c)});
+      note.textContent=`Sum of the projects listed below, without tenders or M&A${includePortfolios?". Portfolio and national totals are included, so capacity is counted more than once":" or portfolio/national totals"}. Missing sizes are not counted.`;
+    };
     const bar=el("div","",v,"row"),s=el("input","",bar);s.placeholder="Search developer, country, project, zone";s.value=q;
     const r=el("select","",bar);el("option","All regions",r).value="";
     [...new Set(data.map(p=>p.region).filter(Boolean))].sort().forEach(x=>el("option",x,r));r.value=region;
     const lbl=el("label","",bar,"toggle"),cb=el("input","",lbl);cb.type="checkbox";cb.checked=includePortfolios;el("span","Include portfolio/national totals",lbl);
-    const list=el("div","",v),fill=()=>{list.replaceChildren();const m=data.filter(match).reverse();m.forEach(p=>card(p,list));if(!m.length)el("p","No projects found.",list)};
+    const list=el("div","",v),fill=()=>{list.replaceChildren();const m=data.filter(match).reverse();totals(m);m.forEach(p=>card(p,list));if(!m.length)el("p","No projects found.",list)};
     s.oninput=()=>{q=s.value;fill()};r.onchange=()=>{region=r.value;fill()};cb.onchange=()=>{includePortfolios=cb.checked;draw()};
     el("button","Export CSV",bar).onclick=()=>csv(data.filter(match));fill();
   },
@@ -154,7 +156,7 @@ function draw(){
 }
 
 const get=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-Promise.all([get("data/projects.json"),get("data/news.json"),get("markets.json")]).then(([a,b,c])=>{
+Promise.all([get("data/projects.json").then(a=>a.filter(p=>p.type!=="Manufacturing")),get("data/news.json"),get("markets.json")]).then(([a,b,c])=>{
   data=Array.isArray(a)?a:[];window.allProjects=data;news=Array.isArray(b)?b:[];markets=Array.isArray(c)?c:[];draw();
 });
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
