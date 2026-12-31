@@ -168,7 +168,11 @@
    "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/"
   ],
   "enriched": "2026-12-29",
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Not confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -422,7 +426,11 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDZFem9qS2k0WUFGT3d2MHM1REV0WFJpVjRRVVpEQ1c2TC1oRlcwb1pYaWZfM0Q5VHJjMThkTzRqS1JXeDJDRHpRelpqNkRpZlU1aVA5eHFaTWtDRTlEQ2w0X0ZUT05ZUUlXMUNodUt4UWF2M0pnenV5TnFZbmhUbEFlYlV4VERJSU05VkRUYnRCTmdQbDMzSVRqVFNuZHFBY0hydzBiTHREd2lr?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -801,7 +809,11 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2tHLUx6N1NFZmozeUZFOThxZ0F5OHZUWnlhU1gwRGtXblQ5YTlxOEdKbGJib0F4ZjVVWlFtbmNmU1lUcnJBZExWN0Vua3RhMDZsTGFmN0VUQjlwOHk1eDIyRmZVdXUwYVFIRWlqQmQyMU9LZi11MENYaEZRc3E1SzgyUlA4UzNoSXVqU2p5ZUlRWHc2ci1JazJybzBlOEZqQlg5eF9vTXhIZjAwRGdFUnM0UnZtelY4?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -836,7 +848,11 @@
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHVmN3JpQnJfeHQtWFNmVnAyZTdaRkNyYXhyMFUtR0NlaFNwS1JVakstV3c3cUsxVGdoelBJNjNEODBobm1jS3ZDaW54eGFFZGpDU0hOSnlGRGM4QUlqYUpKV2U1UzE2eW9tbGxHRDU3U2xlSk9wd05Wd3dmcHlseTFyWVRRLXBBTFpkUGoyd3B0NWV6VkNUNUdRa1hyRGVpZGFHby13?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -900,7 +916,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUHNRcHM0RGVzXzRCR1NYeFFpLUJibDB4QVZ6blBOVnVXbkx4T2t0eVhfVDVWdXJBNFZTNXVncXBaLThBWGVxdFhzRjBkREVlMzRiXzlxNlEtREJHX0EyY0VMZ0J0dVBMRUM0QWFRR0RuVjN4SzNINVgyemJXcnZOUnBHQnVwRGM3MEpXYzVTWHZuMHBzcEVMTVRFTTd5MzNUTTQ4MHhlQ0MxSnB4TU5XemgxUnFKTjJ2V0szTGlfOVp0YzFjQ1NfMEdKTnp6TmhnQ1R0bw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -1245,7 +1265,11 @@
    "https://finance.yahoo.com/energy/articles/esvolta-closes-over-180-million-134100040.html"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter",
+  "disputed": "developer?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -1621,7 +1645,11 @@
    "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -1651,7 +1679,11 @@
   "source_url": "https://finance.yahoo.com/energy/articles/second-life-battery-project-b2u-105125698.html",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter",
+  "disputed": "country?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -1683,7 +1715,11 @@
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLTdqNGZYbEFncHE2em1nYk1tS1M0Z0I5eUpXM3JPRE5hS3FiOE9yYVdlbUNHR3dZdjhfcVUxOTJLZzZualRXQm5maEoxOVIzemxIeVhXbkNkVklGVEpmRFM1bkxKem5sbFEtQkJlVWkzUTNienl3NHpja0FjRTFSOFAtaDk0SjhmeV9QTHRQMXQ2djhwTWp3VnFYVkk1UmxVaU9STHMwdDZFSXJ5eURleko1dVNaZVNJeGFyaQ?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter",
+  "disputed": "developer?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -1747,7 +1783,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblNhUDFyZkdnc0pDUlM3R0lfMmZUVUhNbHBnZEMwOUk0WExNek1JTUpnOW1GcjlXUS1SYUtQVTJVUGRIczBVUXZvN2h2SWRvUy1oWU1IZGFlWk1hVG5tdllfMUlya2FlSXZTRHFLOHYzVldBa2xzZlJUQ1czQ3FzUi1MUlR0bW5fVWdtbTdDbEFQeW8?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-10",
@@ -1781,7 +1821,11 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWNrclNBMEZaQlRCZTBfZzNaVTdTdjNTdkpBSHZnSGJTX0E4Wk9xcDVaOWJtVUNLTDF5cnF4WDZpaW11STFQZl9BcnhmM3ZyQV96MEEyLWY2VG9QWnNxYlk1aWZiXzB0VWZIcnE1dFhlNmx5Q2I4bFlpY2w0R3ZDQmYtT0Z2MU9iZlM3b2dzRzhScExlei1yeFY2aVREeGRmQXIxc3BPRmtPcGdFM3dJdVZaV19rSjlxUGc?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-09",
@@ -1816,7 +1860,11 @@
    "https://www.boerse-express.com/news/articles/ads-tec-energy-aktie-druckerei-appl-setzt-auf-5-mwh-speicher-973705"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-30",
@@ -1848,7 +1896,11 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM09MVFdEQTV3X1BteG9FaTZMcnBjWGIwS1Y5Uk9FcFBtbFl3RVF4dU9LOUVpZjhLb3hBVzl4QXI4Rmo0Y1ZyZjlUWEFsaWRtYWtzUE84b3RHUFhFdHZzMk90aUtpc1lsMFBpTmx4TkNveUVvbjg0Z2E3UlJYd2g2N2pJOGw2NjNL?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-10",
@@ -1878,7 +1930,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjlmeFViRllDQkxwSDN5STR6aFRJRXdvMnBNUnZ3MjdIQXEtSklnVnRhSmhVYnlNaWNMX0x4R095YkptUTF0LVQxVUpxQ1VXMWd6RC03Y295T3ZNbGlEcnc4cFJIZFNTaWV2MzlmaW0wSGpKN19aWGxORzRSbkJKWW9RcTZsUHZzRExISUZRa181TDJYTGhVLWl1VWRyV2dESlh0YXhwRUpkYjdDdUhkNmhR?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-10",
@@ -1908,7 +1964,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjlmeFViRllDQkxwSDN5STR6aFRJRXdvMnBNUnZ3MjdIQXEtSklnVnRhSmhVYnlNaWNMX0x4R095YkptUTF0LVQxVUpxQ1VXMWd6RC03Y295T3ZNbGlEcnc4cFJIZFNTaWV2MzlmaW0wSGpKN19aWGxORzRSbkJKWW9RcTZsUHZzRExISUZRa181TDJYTGhVLWl1VWRyV2dESlh0YXhwRUpkYjdDdUhkNmhR?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-04",
@@ -1938,7 +1998,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzJhMnRlcnJzTktJT2hJRmdTVmhTcFZUZkRHQ2ZsdVlickdvX2ZmTjNZejhFcXJkVE5uZUpHTUNfWW44OFJjbFZPbGZUd08wTlhhLTFNejEyMndzUWc0TmFCSDhINURuTlpOcUZaT2Q2N2VjZTZWWGN6SGtCU0RSbTdxYXpQbnU3U0JJQURWT2gzcHhSS25fTFpvSDU5cnQ3MUc4?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-23",
@@ -2004,7 +2068,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFhzdlRGOVp6a09PaV9kSU9HQzhFajRyaUVOWngxTERRRnpzN0RKb1ByNGtrMVppRk9FWExucV9XWXU5bkhYSVBCUnJ3WldLUjRmaG5MVjN5NTRXem90ZjZaNE91eWhYWU52WWJJRWhkcndleGl4ZndzWUNlNUpNdFZwZVNCel91Rm9obHpWRk8yRDhYWm9LVkkxbVNGejNTZzM2djBmMjhjS2pCdmlTVk9JeXprbjQyUXd3Z0FLNA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-18",
@@ -2070,7 +2138,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3ZxeDNDTHB3a2ZxQVItX2lOdTNpeE15ckxMaVBFTktRSWltZ18ycUh1UDlqTjRnV3hMRkRWQTIxM1RKTV9qMkNUeUZBekpldWdnenljUFZidzRaZTRYZVdJSkdLV3BaelUyYkFDclI0bDdNakNLR3ZZSVU4ZHBVSFZ4MmZvbUxXYnhHM0c4ak5jUQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-04",
@@ -2102,7 +2174,11 @@
    "https://finance.yahoo.com/markets/stocks/articles/scatec-ob-scatc-wins-brazil-061349344.html"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-08",
@@ -2132,7 +2208,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWJ0OFR0aG9UNHdTODZBRmhVc1Uxak9jYW44bUFZTnhaQXlQdzRsTTZvYUJvM0JrODBsX3JkNGVtTmpLTVRlYlRnUlIzb3BlZ0prVzdPcWpRWW5yRDIwYU84Z2F1UzNXQkFTREhjOUYxXzZOWXU1VjBpNmczVVgwbGVnR3Y5NDdITUVv?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-07",
@@ -2164,7 +2244,11 @@
    "https://news.metal.com/newscontent/FMCKPMZU5CXVLJD6CGELIXTWMBAXCCEWH66TY4Q-smm-pv-ess-flash-neoenergia-plans-250-mw-of-batteries-at-brazilian-wind-and-solar-sites"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-07",
@@ -2194,7 +2278,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWwzUXNFcWNGWDF0NHFVdlN0YkxDTnRLTTNOR1NsVVFkTlVGeXE0M0xRclQ2b2IxdUVfZlFLdTFoVTUwd2ZVNC00d3VxMkpVaHpMZUt6SVQ0bWljeXNDV1A1LVhxZW9ZakRYelNsRDk2akF4NDNtMlVDV0daamZnU09QcXVfVXltZUVRMEV4QUF0QQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-04",
@@ -2224,7 +2312,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWlBrNmRoUUZBQzZMaUQya2NMUGxxU0RwRUljU2hkWm1scElvcVdmdk1qcHFWVW5ZWl8zd01WLVNZQzRJNmxOUl9UNU1hRDFfRjUza1BFS0RES0JqbEdhSXMxNVEyeVNvM2ZxTUYzODJrczlmM1lNYW91YU5TbVlTOUF5ZTl3NWZMRWNLVmNjQzNRQW9xZncwTk9LaTlhR3pEZktWbXdyNkttRzYyTEFpZElRUDJNZ1RzU3hjNXJn?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-08",
@@ -2256,7 +2348,11 @@
    "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-11",
@@ -2330,7 +2426,11 @@
    "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-08",
@@ -2360,7 +2460,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRsUzN3aWhwVHRuZVJYeG1hS21TYTB2S1o1azdYSXhvR3UtX1E0N1BCRFdNTU9oRE5UblhfMEtHSS1NWHNJMjctWkFud0x1Q29uVndwNXplbWxlREl5RXB6WmQ4aGY3bWFRRHlQWmFQdm9USGppMHNPanFkVThvNjdrYklsY3lGX2NNQ2d1ak1SMTc4QkE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-12",
@@ -2426,7 +2530,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLW1fbnpKNFpBVlNoVVN3TUU4dlhmd1JNTGl0cXMwWm12cWh2RTF3Ui0wbnppZ2RDakdBVGd2U2lEVzI2MEZhOW03WnBSZjQzR3BpUUo3ZjBoUDFoSUMzM2lFZVl1bzRVQVBoRUgtV0w2YnY3ZVM2MlB6cTBCMFY4YW93YmFESk1KR0YwZmFNZzZ2OUJ3YU5uQmtBam5jYldTUXRjYl8xc2RGaU02MkhZdUI5ejRfRUR0a3UwU3M2QQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter (headline only)",
+  "disputed": "mw?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-04",
@@ -2458,7 +2566,11 @@
    "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-11",
@@ -2524,7 +2636,11 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0JlTVEzb2NQUi1FbURrZTcyWnRzV1ZzLXYtQTJUV1d3aURWMUQySldLc3NsNmdPVkhJR1FyWm5sd29udG90TUdFekwzbVUzZzhoSkpzcFBod0VOZFl1My1qLXFYUmpWUjdzUHNhV05jSHhJRTVMTWo5cUZBaWVKUmhKZWlvSEFMeHlwLVBIeDJxSFl2YjFzUU1EOG1TUmdkUkFXSVpaYzhZRnhxN201ZjBn?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter (headline only)",
+  "disputed": "developer?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-30",
@@ -2554,7 +2670,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXhjWjNlOXB4cFVKSDJ6QXYwSFctcTBHWXRHR1llV29PLUkzZUxmb1VPRjhEX2pIN1BjM2JvQl9vYXAtWGs2dFI0REhTU0pkZW9BNFIyc25oYWwxaHVWSGhoR3RDTUF2bkphaHFkZWJUdl9qZE00WmVqM0cxbFBqREQ2YThkbVY5YkdzV2w1YWlzd2QzcWc4TW9EcEJnNWRKM2tBcTV1UTh0WVlQaWJPUVp3?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-09",
@@ -2587,7 +2707,11 @@
    "https://finance.yahoo.com/news/energy-vault-enervest-stoney-creek-091550281.html"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-10",
@@ -2619,7 +2743,11 @@
    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYlFPamlDbGVmXzBoRHp5V21menN6MlR1V1UycVRrZG9zSEZEQkpNSU1GQlh5c05ndWtPNzVIdFJRQUkyMG1ZTUtzaU1oU1p1TzBzRUpfNERsRTZKMWU4TXkxRHZad20xUW9pMVdObWFMVHZEanRaU1psODNZOURTYUd6aDVDYUZKOEl3S18tRGl1aWhaM0NLWDhOcHU3MHRGUy1QTmQ3X0xNVlh6NE5uUTUyeTNXWkN6YWRpdzlrcUZZTVhsOXFyV2syM29tX2xk?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-03",
@@ -2651,7 +2779,11 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjMxTUt2RndLSHBHOGswVmg0d2M0SUhSNkp3U3k0WTZpR3lGcUYtMnFIcC1DdkFsR19hcG9BYjQ1NzJtekZ0ZTB5cmJSenhoYTJ3eWotTERtSk5fOG5wUEJuY2w3Y2tCcVBzNm44WWgxR0V5WWVyMVhXZkVqakxmbFRqelF0S0JWZnlfcGxoWkU0M2V6djh1NU9EMzl2U3FoSm5v?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-07",
@@ -2681,7 +2813,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ04zOU5Mek1GMXhybzh0ODVZcF8xODBKME9jTFlSV0RMT0lCTG91MUxlQWdOaG5EUU85cXBfUVVtUHpMcFhSYjk3N1FRNUJXalpnN3dKWUE0cjR1UWtTR3lqMXZaRWRPYjliNnIzUlhoanFwT0wzOXEzZm0teUFVMUlkeFl2OC1KOHpremY1V19sTmdYNk5zQWJMeDhOdU5uZnBKSXF2ekVTWDVqcW1sQVJybDJ0NVhybkg3RGlKZEY4dFpqb1dB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-10",
@@ -2715,7 +2851,11 @@
    "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-07",
@@ -2745,7 +2885,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQUcxUXRzN1ZCRjJkRTUtenJtc3VGOXFsejNrMEhrX0hCcUVSRXBZTmdkMFVoZ0l5NlpnWkt0NGthNXo3TXB3aG5jMjlidU9MTExtZmF4WGxibUQ0Y1R2ZmtQaFIxQnlLWUd3VjVXYU8xZ0Q5TjBhWm5lblJFeVJqSzJaT3JWbTlJdFhMcVlvd2t6YmVfUERQQmVyR1hORW51NnJEWkZpUmlxT3JqTC1kVUx6VEZ2TDVRTVBZTGdXWm9VUzZjOThKSXFfeTcxZXBsTXZXdlNKREVHOWw0NFE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-11",
@@ -2816,7 +2960,11 @@
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0llUFVyWVI2bHdTUVpQYjhNNzdDR0RkNnhfMFBldWlmTTRBUGxMNU9mNjg4cWFTcGtsNVBpTnRPUWJZS3kwSDNXZFp3dkpOeS10MHlZX01vNWEtVW5UVEo4WVg0NTN2cHZCMFRqWFFDVFhIMHlST2w5Q3hZLTZPTk5zc3lRQ2JuNDdzT0hmemk5cmJNeGdhcGN2MTh4eEMwSHp4UmpRb094a1JiREt6dUlkUXpZVWdkN1BGWTYyZnctRjg?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-05",
@@ -2846,7 +2994,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSzJoX0FaRmlwZ1llR0ZLb1J5QTAtQ0xodDdBdkFzQUlzRHRNWHNudW1Sd2pCV0JhMDlRWXhMT1IyTmFLWVRoeE00VVgtN3lWQmZDUldib3c2UmpMZ19RNVlpWmZsdVVRZWZpeG9CV1NmXzBXU09qRlBDMno1N0xzY0JIdmFUODBkcnBsd09tOXZ4SkNoYVFhYnRCOGJrekVHTkVJ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-13",
@@ -2876,7 +3028,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU29EQnAybGJoRGVYb0lXQlYxbEpLTTBWTkVBQjNUM3Y5WVYyUDFRV0pxLUFfZ3lPNjN0bXZuWjZQVUFoN2VFMWtQZnJaM3RuR2h6OTdES3ZfLWJqQ1FfbGVzNW9tbEdVTUxMd0ZkYmtOZXh4VHpNWm5MdEtCSVhlMGEydmJBX1lUcHJ1ZG4temJJcHNrVUtQeURpX2NZbkpjUFA4RQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-30",
@@ -2909,7 +3065,11 @@
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNk1MbGFDU0lva3Brdl92RjJZbWluY01ORGRrQTd0UE9RSHFBVEtHMkJwTjVTbkhuVU1EcjROYVI3VFdOSm9zUzhqQ0dBaldUZ0VzekJEejFPTWRraFZvZE9ZVnZkYVdwdEpaU2d1MGRzdW5WbHhlU0YzN1RFelh3S1IxSGVzZEZVelBuN1IzYU9BQ3p4R2E5WVVHOG9IZHBzSkhsTWNyTjdESXAxWkRPRkQ1cHphVWtKbV9aTg?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-03",
@@ -2939,7 +3099,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXVKNmJOSzFxOG9KYjF5eWpCQldHXzRuV3hXYTdJUS1UWExJeUVhYUdMbmphSWdVWjg4Tmd5X2ZjVzFxZ3FibmM4b2RNdVlpM0RuTjhmTGtlZ2xNWDh4NUQtM3R4WlhOcFFiUmJkX0s4UzZ2bEJwTWxKRFhFclpyZlY5aXlSWHdlVGhvbA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -2969,7 +3133,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3diWUFQLUNYSGl1cVQ4YnBlb2kxOVJGYW9RYWRxOUNEdjJnTElKanZQcW03b2NGSkVhSDAzdXhqUEd5blppVmtVUkZJWFYtSzRSYTROLWF0MzFIanZVZUJWMjRSMGJ6NklGYmtTOG5mbEtmZ19RNlVVVjFLNVFXR1VFOFREUzloTFB3SjZpNmt6cVd4UXNaMmhxN0szZTB0ZmJGVFpyTnlBNmIyZUtnaThaZW9mZw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-20",
@@ -2999,7 +3167,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMS1Id25ZTkdwQy0ybGdUeUU5bzdLd2VVYVVaOG9mc2t6X2FBamlSZk5EMDNFSFhESnF3SzRRMndGcjk5UWhaQnJfOUVFcUFwbG5ldHdNMHZaNl9rT0gtbjR0NnRKamFlUmFCZkJVSkJ2alJKUFJ2Y1ZYS2dMbDNDenhjX0FtWWwxNlpIbkI0cGxTbEZjbzBwNVIxUlpRQU5fTVFUUWlnSHl1eVdHeXNkdVhLX2xSRVV5aklueQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-18",
@@ -3029,7 +3201,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnY0Vk9Nc0p6b05Xa3R4dHZNM2FfX1IzWEt2Z21xUWY4V3libkpIWWxITUtObjBsQVc2SDdLRnpkd2VMNFRMTmdObGlhVlRxVkIzY2hRbGhHUHRFUFpCcUNMcjNnd1l2R01wdXJrWElzdW9fWFhlS2ttMHFKXzIzQ3NwOW80QUlfcXljQjZaWlBRRTBxZThZbDB1Vkc2NS1iT0lSM1NCa2ZwTWtGU2JDaEpiQ2R0R1dVNm43YjVMb1FpdjFNbWFSTnJlNTVmQzVqcXNuYXAxU2s?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter (headline only)",
+  "disputed": "mwh?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-04",
@@ -3059,7 +3235,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVFENGhqZXNmcTE5NnlUc2NrVUpvNzFId3VzSmp0RUJtMFhlaDQwMFlHeEdtMDNucWZ6STRzbGNHSS1IV3RHQTVLcjF6dm9YRk5Zb0k5R05DX3FkWV92ckNIbi1SYUhXSXdYbm1Sc0JrTnVjREF6OFFEczQwZDN5VHhMTC1mRmZNZ0dKNTMyYWw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-04",
@@ -3089,7 +3269,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYk5sWWtYTk1xYkpvRmRYeDhPNHpwakR4VzRnUl9YYXo2MU91bEVDQUJnbTU1VVNoRFdFd3lqM1YwenJZaFVGeEE2ODk5bmdINk9Xem5VMWtSMF9LczRKRzlJby1XOEthSHVad1FFdWRMcEpnc21pYkxKYWlRNldNa0tZb0dyRU9rRnZUb19QRHpySF91cEk3ckRmczBtbEJfTXk2QmhETQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-12",
@@ -3122,7 +3306,11 @@
    "https://www.pv-magazine.com/2026/11/11/german-utility-plans-30-mwh-zinc-bromine-bess/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-06",
@@ -3155,7 +3343,11 @@
    "https://www.powermag.com/hybrid-microgrid-combines-hydrogen-fuel-cells-with-battery-storage/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-10",
@@ -3185,7 +3377,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSG1RZmRIa0tfSklpMXNVdVR3WUh5azJYVlhGLURCNTlJUDU1YW56TVVYVVpWSG5BN2IyazhUUFdaUmVCN2lXMUR4aXo2c1BSX3pGaWhrMjRjUy1kTW16Y1Vpc0wzUzlDLS1iYmI5a3Rwc0stTXJrWm9fdnM2VXZSNkZQdmNWcGFpenF6WEtaaFQxd1ItdE1CZkVmUzMwd01VbU55NzM0bkQyRDFqeEJNczJBZk52QWpNSVZaai1yaFVZWjhvTTlPQV9jSnR6dmJOenc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-13",
@@ -3219,7 +3415,11 @@
    "https://pulse2.com/sunrun-captona-preferred-equity-investment-supports-9400-residential-solar-and-battery-storage-projects/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-13",
@@ -3252,7 +3452,11 @@
    "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-18",
@@ -3285,7 +3489,11 @@
    "https://pulse2.com/avantus-expands-corporate-credit-facility-to-1-28-billion-to-support-solar-and-energy-storage-development/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-03",
@@ -3318,7 +3526,11 @@
    "https://markets.financialcontent.com/streetinsider/article/accwirecq-2026-10-30-revolve-enters-into-definitive-agreement-to-acquire-three-project-6-mw-battery-storage-portfolio-in-ontario"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-02",
@@ -3348,7 +3560,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeV9RWkpEdENjbnhlYWpVSkZoVXVuU01JUkVuRGR4MkdOZEMtSlA5VW9RbTlZMm1NRWtxbnFWU2VZUHNZTHRFVkw4ek5OdmhpZHY3ZHlXTFB0UGV6Vl80MGFhNXRlbHZwWlRhdENmUzM1eE9KcnlfQ2FzNm9HNDA5ekx6NDlQMURUb3hwRkIyX183WS0yZmJjNDFhdW9yekYxNFpWWWRBSHpjQQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-20",
@@ -3380,7 +3596,11 @@
    "https://finance.yahoo.com/energy/articles/cmblu-imperial-irrigation-district-announce-190300889.html"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-30",
@@ -3410,7 +3630,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnpKdHBPZkdDNHVZRnN3elE0YkhBdWM2SG9PUzZ6eEZhUjN0Z0ppbnFMaU45SXUxaktDRGFJZFNnUkNKNEM1YlE1SWZyN0FJdEp6MHJfSWtEbzFuYldvOTkzdVBMSGdpTGEyVlMzcmttN0xmTjM0bkI4dzJKaGNPR1FTZVZjYmlMUlAwOWlOZWFONEgtOUZpOVhkQzc4V3cyRFB2U2Z0ZWxGdVRJeEItSUViNmhwT1l6Z0p0eFcyYi1QTUtpNkJiWlktR1E?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-13",
@@ -3440,7 +3664,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc1NkSVBwVHhMSlFJTUJIdDhsa0ZvNzZuNW1tTzdDcTlra2FnWXZ5SE95Z2ZrMW8wNzFnRHQtTXJWanFYa2hLNzlGQy1tYURULXZGTlRac0g3VUVaWFJ5d1ZSOEVrbUp5UkxiM2Ywb3JvVUpRelRLRkI5aE5rWlhVNGJhOWhjWklfQk0tekFXRXppbnBkaFJUSEFqMHRkaWt4YlBfNVZqSzVUQklYR3VwU2JaQUZQdXVlZGFocTllSlNGU1dIZ1ZrSUJqSHhMY2UtNUw2MUNjaWZqYXVKWWxSek9jWlI1cHlkY3Y5Qm5fcw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-30",
@@ -3472,7 +3700,11 @@
    "https://www.pv-magazine.com/2026/04/14/dominican-republic-opens-bids-for-600-mw-renewables-tender/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-30"
+  "money_checked": "2026-12-30",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-16",
@@ -3502,7 +3734,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRk1BVGZQMTMxY01md3liZndaLXRUWVdNNkk2Z2hGZzBaN2kyMkFoZnJPRmIyMG5oYURZczJwYWtvUVlrXzdXSXVCRnNKeVZFR19NdFY0UTdJdzlYUHM5QUtaMGd0QWRyN3JJZU5oSXZtcVU2TFhCOW5oVXVIZDF2OE5hU0Eyalc1MnZUMlhZdGR5M0FrbkZMZy02ZFBpT3E0ZXZFR0ZQc3VVZHg5bHRGcjJOOFkweXFTeXNnaGJDcC0zM2xCVldGTFo1SVR1LXBWdG9DaWN4dlNzbmNZLWcwOXJJbEllZ2RWY3JHek1QdVlrV1NBU0tqMnM4NTVNQQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-23",
@@ -3532,7 +3768,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM3h2eXo1ekwyQXJtZ3hBMVZFbzIzaVdrR1dYZDNuNWFfcGJselM5TGFSbG9zSUVOQ24zUzNIZjRRbHFGZ3NOTHRFS3Z6OVAxS3p3NGJpcmlHYTFlUzFwSnVueE02N096VGpaYkI3dEVINXRUcWw3R0NHekIwMmxxTm1HaFZDNmtwMEZqd2VWajZNOEZZa3hvRjZMdTFXeXZGb0R3TVlPOFlFZzMxcVJDaExVWjBCNVhjWVE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-10",
@@ -3562,7 +3802,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYnVjMkt5TDRNcFRqbkdzc2dhdnV3UnlvcTZheUV3R3VrX2VnTGZSTHQ4MW1tR3FYS0R1Z21XU0VwNWd1OFdIbGpsbEN0V2VyLUJ0dGZvX005Nm1ndjJuOWVXMkJtUjFmSWZ6akRnOFVYRnJrNDdYUTRydU1WQVhWQU1FR0JPLUJjWU5PYUJQUEZ6YWNxSDJoQXRtMEJSdk9kSVh3NkRKWDcwVHBxQ0hXMUxEcVhsT01WZEdsUHl6Tmc1eHdxanBvRTFQMTcxWFRhdWlwZk1mSXRaeGVTUzZRTU5ZN3liOXA3SDE3cQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-12",
@@ -3592,7 +3836,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUk0VEtUOUZMZ3d5Njh5OHlpMW9ZN0pmREctYUhhaWh4d21Gb0RKdWNzLVpaQUEzajVxTW9kc0x6VE1heVdFV3NsQ1Y3X2RtTURtUmJ3X2JWYi0tSDJHZlVXbWdSOEFGdVdJRXVOLVdyaVpmMzl3WFJPT1dTdUo5RDV2VXZFQV9SZXdSN1Y3Mll1ZmwxWG5uTEVnMm9BMGNXYTk3MUY2VXNKbGlFX0k2UUxzNlQ0SEdiejl0anZFY0Nua3hqSkJ2TEZ6cU82cU1xZzNHN3lvV0pxRGViajJkaHh2b1ZPdVUxajJJeS1iQUxleXN5TUFEMUNVa2h6dEhiVDhvblZnbVZtQzA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-25",
@@ -3622,7 +3870,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV25Vc2MzZDV0UzFaY3NMRFFCdnN4NmVxdHJGaElBVktXYm5LTWVHQkFPaVl3NkVueXFJazdxT05JM19YdjNFbkNEY3NaU2lOTHlrcjVkTmZNV2lRelVyTDRBMVBveXBmZ3ZTOFhvV1QwNlAtSUFiQzVpVkRKOWIxdFNXVDlIQXFf?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-19",
@@ -3652,7 +3904,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUk5tNUhTQmdwOUQwX3dxUnNELWpzY21SV216S1EyUjFxbFRXSnZZaWJYbW1aT0lkY21ycjBaNXZibHRhcGpUa3haVmtKR0VGYm52WXZzQk1xbnhTaU9DMmlhSVdGYVIweUFDUEZFTXpoM05tUUFwQW14aVdGOUlfck1FNlE3bmk2Z01MX1laWXR5MUhHMEhiel9lNkxCWVF3UmpKZ1FYMjhUMlRlWkNJT05IMzJtanBnTGdHMXNHeUJEbmNPQ08xdUVLYnBPbm1lZ3d0STJrZTk2eVN5a3o0WVhPVTFkSU1PNFE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-03",
@@ -3682,7 +3938,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkcxYzYtUTZLeXhmU2RPel9RWTdleWdGWGFYbnhiRzJ5R1BIVWtIR2dzZ3Q2eno0MTFvQkdDUGdGaUJtUzY3MlpZMlFaR3hzRHI1R0RYVTR5TTJxMl9BUmhhUWRHWGVKQUkzbG55S241U3FIUnZTN1pFaDhuYUZFWGxrYlVZT3lWWWhBNl9jRTI0M1BWRVdneUdERQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-24",
@@ -3714,7 +3974,11 @@
    "https://www.pv-magazine.com/2026/11/23/jordan-plans-200-mw-solar-100-mw-400-mwh-storage-projects/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-03",
@@ -3746,7 +4010,11 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjk1UG5vczBWb21zWnpOcEF4WENNT2V2S1dLMXFMT3FQWkVzY0JITEViNU42T0N2YWF1XzJCRE1LZXI0b1ZkMFNPNWxYdkVJaHVmTVRpM05BN0RYWDRSSTVWQU1CaVdGb2I4MUd1R2N1aDV2QzlyWjhudFB4cXNzclVZUzVDdF9qZTFXcFBXQkRTVUQ4SUZUZHo3VXc0dU4weXlQWUNLWGdSZFk4?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-02",
@@ -3776,7 +4044,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzZJemllMWhvYXNkRTVxOG5aNFJOLVViOVRCOFRuMmFDQW8wYUJmUVlCTDIzNTRlckg4ejRaQ1FycV9vM01wWFFTYlNXREljRHhLdWY3c295Yl9LWmF5dWJIZS10dEQ5QnU3Xzl1UGpVZEhCVkE1T2N2MHpCY3d1bVZwVWdvOXlWQ3c?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-23",
@@ -3806,7 +4078,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMnNoNXVtUm9YdktHNW1mb05jZ3hmX1hhaC1oZGtmcUM0YmJaUjVWOTlEQTc2UWVURUZDQjhmVk9sd1lpeUM4b19DbmZnZ205MGdSNGU1Y3ZhdGtiaEswMHVQZHJRNGFhaTJhcndpejNsVVc1MllxbkpYdUl3cUFfbnZqTGc0Rzh2dExydjNWdlZHSnJSUW8zMklzT0NSalA1NFEtV2VuaHhsaG02WGs5ZlVYZmVaU2dBNmVpWVdiN24tOUwz?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-23",
@@ -3836,7 +4112,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TcXVNbVlLd25sRV9YZDhHcE9UZTBmNVhReUpMd3lnTGROb3NDeFNudHBfVWNLUzdIWGtjNi1fVEZBcDRabmxOZW91Y1B3M3Q4RVV6Q2VTbTdyeTJJaHdueGNCcWxDcGRVcTJMaUQ4WEgydkF3ODJDSA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -3866,7 +4146,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdlNDVjllWHp5VWpUSi1qLWFVS1ZFZmlwaHI0VG1hODZrVVU1T1FVdG9waTB6SVNfVHI5Z2xBQXVNbVE1SHIxVFFLS1lvbVIzbGl6QVotSklRR1pxWVpuUDRVeHRObjNLTUZpM19mWE1jMGVhQ0V4UzhVcFlqT28tb1JwSDVxX0YxMUc0U2hEODR2VEltXzR1VUlVbUpSQkdycVY4c1kwSlVYcFdUTTB4SWtUWGFLSkg5Y29hd1o2Zw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-17",
@@ -3896,7 +4180,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHpLY3dlX0VHbEZFRGxUWkZrMDZuTzhXbzcxclZYODc5a3laN2VtS2dYQWQyLUxuUDZ2cmstTmo1R2MyV3dzVEctUkJxa3hkUHkyN19BWDVHT1QxNmhkTnZYRUpQUzZsNFlpeUlicV9DWms4dmI1Y183dmFuekp0LXBZWDI0Q0dpMzlqMkt4QU5OanNiQXY0aUdEM2lkalFCc28zX05LQzM0cmd4ZTBLWkpNb190VjVqX3VMbmI5cUF5bldudXlobUtHbEZNYjhNcW90blA3QQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -3926,7 +4214,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHlNUVRiTzEzQUxFNks2MzlXZWJmQ20teFNud3dRR1lOaHd4UWRXOGhZMy1jNTdna3BaVV83TE0ybHkxd3c1TndPVFpIUXpoeHN2ZDRydlBwb0drU1JWeGV0LTE0cEFnN2xORnNHU1ZfRVJnS3FndklSVzdEaUFTdENLNDVtSjJ6V3BJV1FCTmd4a2hLZ05GckZLQ0JDV2N6bkF2WXh3?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-23",
@@ -3956,7 +4248,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVc3dVZJeWhCT3N2LVBVdmdOdEM1Z1kwVHhua3gzRktLS3JFc3dScUMwODFzb3l2VFlaejBKVjltcTBhM1FKUjdSQnh0UUxSSHhleWx1d3ZEYk82WHk5eEpQU3JzRHpycUU2WERCNkR0S2x1ZnNtcFZUeS1iVU5raHBmbW1kU2VsSUN2RDhiQnVFMVVlR3hLOGhGZXFVRElXWU9jc2pWb29GRUUtTmxSQTVIRWdQWGYwX2lqMzBvbFBTdw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-24",
@@ -3986,7 +4282,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFNpa0t5c0hTMnlBclA4UGxOSC0wN1pvZlI2QzVmYm9TVF9WQzJjYzVrdHJtVmNZcEJ5WURZb0Z2RHkzdlFoeERQNEdSMUhlN0xXaWVkTTBIV2ZXWEhBTFVNUXdENk9aZDVfYW5hUG9OQWhKRFozUWxtbEtOSlVRTmdqa2QwQUZZZFNSellxYkx5ZS1udk9hYk1Ldk1rZlRKa1pzZzBRTzg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-20",
@@ -4020,7 +4320,11 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEUtN3p0d3BJQ0pvYm1CMF9XUHBvOWpTSnZwUWM5czRsbk9rTEhWbFdOTTRBXzdIS3Rab002ODZqcllwOFhpZTN6Wm1HU3JFXzBCVngwVWMyZldOVm44V0VHaEFNVVJNOUNnUkotYzNTYUNIWVVMM0tLR2dlZHVWdkhnNFI0bWpQaDRBVEpSVVFSaUxJUjRrSmdYM3dsWGdURGRrS2dCeHRpZDFwZzB4MG90bjZOZzVGdkcwQl9fLTlpSXBCb2hfREU0TVTSAdIBQVVfeXFMUDk2cW5saWdhQlR4emtjemllV20za2JUSUFNRkVNdGl1QVRwTUhocXNHVUNLOHVNMDdjUXF1X05Rb1VFWmo4cVUzMmVYZ0UxblB3ZnFuLUdNaXRaYTlWa0F2amZFQjZLRUxsUTBxZ3lrVTc5bmd6NnJkWUI3UTdJRlVhSnloVjRMa3VMZzVzdnl6UTZLUURkNl9YNVdBeXdXc0Rsa19LM2ptYVI0dkVzSTFhazB3cjF2VXo1c0VuRFQtcUMwTFE5S0Yyazc5YVpQVzR3?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-17",
@@ -4050,7 +4354,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUZZY2szaW5sdU9fRVpuNE9LSTBublZ6UHVCRjZqcUtEWjltTm5Cb01VZXEyOHRvZkVsWnpfN05LQTVsRHg4WElOWjlQSy1jcG9vejNfbU9BTUp5eXVOdWZSblc3NHVhdlZSTEZaZXZwdmR2Q2JCTmN1UFpMTVhHX1Zzc0JhMXQyM08wbTRKYVpPcXREQ0RzdA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -4080,7 +4388,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVE8zSk5nd19Mc0Q4X2RqX3VkRHJsZElzeGNvNm5rcUNaR1pQem9oYW9faDlTa2JaZHNEZHZrN2h0V1lwYmoxbEM5UDAyMldTRFBPNnNQSVQzQ2NSRUVVWWdZOVB4Y2N6cEJ1ZGdvUlhXdldaMllVZmJwc2M1NVJQbzV1eGdibzVTSk1zU0F5WTFMVi12YTVNMUVJWExFUQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-27",
@@ -4112,7 +4424,11 @@
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkx3UFlBRW1mbDZTSDhTUy1IQTJsM0gyMzA0T0VZNVQ3U29sem5uMnp1b1FhekxGd3RIY1U5cE40VGxGS2V3V3RtNzluMFdmMldsZ2RqekstelhCVjMyeXRvY0Izd0sxTTh6UFFFbjF4dkRacFJPbVNrN0M1NUZmWUl2cVJIdHptYnBIYVJ4QnFwalpCMWdyQzJtVVdBNzVzS19RWUROZUJ4YXlTUVB2SU1oR1VDcm45MWtscndR?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-03",
@@ -4142,7 +4458,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcGJuWkxvV0owRG1yMkdoTkx5ZTQ3dTlzV3FpRGVmb3VVZS1Pd1RXN2FXSmlKakFKTklKLVhGckxjZ1dERTNkOGc0NjRKSEN4OC1UM1d0THZBVUlweHAxZWx1ZHFSQ2lZUUpkWVkzUUNHM0xrRHJwMXlCU3dCdWdaWTRVSHU4aVBmSm5yc1A5NXhiVGFPbTlaaWNDSndRN1hvT0NfM1JNeDhYSzRCQUZtTl82YXNaeW9kNW5ZTThZQld1MGxxN0NWOWlJMTBsZEE0MXAwNw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-17",
@@ -4172,7 +4492,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFpuRGVHeDdjNUxKQ2VSb21WdVlJOXlJZHF6c3NQamxmNlVuM2U3dFA2YUF4cVczVE12V2o5NV9OU1dpdk1TN0RZRVdON0FPZzJsdWtadEpIaHdzalQ5SmxEc1JOYWdwUGhZWU1yTU9sRjF5Njc2Mnc5Y1lYTllRdEdpWkl6QzdsR2k4TDllbjUtWkNDRjBjbHI1QkFsdmFzUmZJNlNWdTA3LW81MXc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -4202,7 +4526,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWU9rZ19nY2U5N1VHMTdKVmgxejh6b1lsdXBhWGpQUjFieG1jUE85Q0RzY25RcE1DOElUa0tOVUpZVTBWSkZWdFZFekNpV2NmcDBiSWJJMWFNMi1OSTBMOGFyWFV0YTh2dEllNXBJV2QyQkk1MFFGVjJra0dDMUJkSVo2Rm4wX09GTzBBbzhMWHIxQWV0SGk0Sl80M1ZoaUlna0NRMEx2ZUF4UQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-19",
@@ -4237,7 +4565,11 @@
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbEhYYXNFSnd5UEdKVlM3cUFOUDlxSFpDZUtzUGJzeEJySTdNZUpOQWE1eGd5LTJsOGZoc09kVDU0anI0RjVyc1JNZVFvc0xWTGpGYlU0MWZNV1hLSXV4ajQtRXpwbDVDay1pMEUtbm11S0R0aUpvOFdoajZ5RnE1LW1pZ2cybllYTE1Lb3ZMdF8yMHlkbG1kcWg3VkxpM1N3a3VyY0tHSGc3ZkE5Y2tiRXNTanZaTFI1RjhGVnpfUmFoTzZhZFBFc1Vfdw?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-06",
@@ -4273,7 +4605,11 @@
    "https://www.finanznachrichten.de/nachrichten-2026-12/70279893-nhoa-energy-marks-construction-milestone-at-energyaustralia-s-245-mwh-hallett-bess-in-south-australia-004.htm"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-13",
@@ -4303,7 +4639,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2UySUkwQm9kSTRZTElDRDdzMnkxTWVBdjYtdDU3TWgzdDVfRXlTWUZzbFFxeGxQa28xcmJtRWFaNmdXV3hGN3RhWU5iX3piZFVJaldKMm4tWGhvenRoQ3VWaURCQ05MMlNIb3lkdU9FWGJSWUw4SmJ4RGtwYzZpaFZuQXgyMC16ZWdLSlowczZvUHo5V19LSHZlZnQzTE1Tc2VFOGFUUmM5NWc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-09",
@@ -4333,7 +4673,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHFXSkl3UlBGUVNpOS1ZVndmZ2JDaWsyWEhBa1FWTjJrUHhzemZYQlZsQ1lhYXBxd3V4Z0ZjT3hNRFRJb1k4N0ZFQlAyRDBQR0lfbmVZb01tLWpRVGJzSHdoZGRVbHFGdTJpS3JRdDVSaUpFX2dVOUNtQUtrQ1BibUlDYjduNWN4cDkza0xsd2EtUzN3ZU95VEtmanF5ZVdlam5vNEFraG5ZV1hEV2lvdFVrZHpkdFFW?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-11",
@@ -4366,7 +4710,11 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZUloRmEwbzNybWhfWHN1YmZMcGs2VE5Ya3A3c3k4VTNDUGdqOHlhMkJYeGtfc3lwdy0xRjFUTk1LTklzdFRheW9SaFhUZVJLdEJyOEZXbGg2bkxybzlwUDlkTEJrdnQ0NHFHZ0s5ZjNEUzNsOU91MGVUTWFDOHNiSW5rcWR2cVNNS29CU2JwMFd4RVR1a1kxRnB5bndDMUFiT0hqdlJIWUV0OU1qbWlzbDlRbjhaeXJHT2J3NEtBeDBVX2FsZ25J?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-12",
@@ -4396,7 +4744,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSzVuZjU3cmhwWFh2eEVFMkJucDRfNG9XV3p1R052OXR1SFpUSDFNWk56eEYwNXJRaU1mUkZ5Y2NFcnZZN3VuTjhQbkxUX08tbVhqMEgyZjI5QThURTAtT1JPLW1ZdEttV2t3NHdjb1QxdHZYeWp2M2JUdlZmeTFKTlNQTVlsMW1VczFzb1BDd3FUZ3NtZjd4MWRIWVNNam9aMk9wV0VtcUI1djRZMXpyelN1WjJPaGEwd05oNWJxcw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-24",
@@ -4428,7 +4780,11 @@
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcDdGY2NleS1rcFkxMGV3UFE2b3J3em50R09uRi1WRlVkVXVmZHh5TmtmN2JLeUk0eGNfbG1sWEVwTDVIbEs1dVpNaVdfRy1vajF6R1NlR01WRUwxQ1Vab1lKRWZSWkp3OU5fYjkxWGlLTlhITVlUbWZVSFV6OWh4VTdNMnJDVkFRTHlBM3F5Qld3VkFuZXJBUmpyRUM0S05xczBZWUpsOFZsdm1tWG9BcFRJRENLY296Y0Y2clpkSjF4dVJWdGl0OEtLVFllLTQ?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-25",
@@ -4458,7 +4814,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLVZQTXZBTGstUk1mM2hPMDVuTFJOLWJUMjFGclRucE9PZ3padG5fTmdXR1YtcmMtTUhNSVdqU243VG5DbWN1UnN2ZVZqRi00ODF2bzJCWHRtR3hueUk1NFdBWktVakNOSU85R21NY2lTQVEtLWNvMzZhcW1oWW5RWklwZXVCejBnSTlZLWZjRWh4VlBXaEtPcUtn?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -4490,7 +4850,11 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlLMUZkeW1oamNvR0s3YnE2OVU1WVJmeUVuVGtFN0oxMXFDWldJOHllYjJ4djRwOUJHMGM3R1lBS0pKOUE0OXFuLXdIQVhlVGFCVW4wWVlPUUhHNjMxQXlsU1dHSkRCdEpxWUh1d2ZMNlJobmg3bjhkWG5TY2VwcEpVLVBYVTZmYXdKdDVvWDNBSDBEcmN5VUVnRXBjTGtweVphWTFNWUtUZEZuRGxCVl9GcHhFUQ?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-11",
@@ -4524,7 +4888,11 @@
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEo2NEE2dlB3RGlRMTZZTHFPSFBNb1FYWEFfU3lCNlo5ekdFbVNwMk82aW1EY2lzT0s2U2kwcnA1OW1QM3ZLb2toNmw0RW1JMEFPUlBGM1hsY3M2di1EcjlrTDRoSlV0bFNwYmN3X180M3hLZFR6bGp4cDh0d29Kbkh6MHBHMkI0b0xNZUhnQ3Yxa25NNC1jOUJfTlZMMUhDY2xqWVRQaEJqNTJmQjQtUTB4NDg3RDVWOThjTUtB?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-25",
@@ -4559,7 +4927,11 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ2szYnR2cXFmTkVZVzAwRDlhSlVwYkpTcEJmdXo2aHNZS01ZNUREZklFcjhwZEFUa2NvcVRkTGV3aVIzYzZiZElyU184cFdsVksxd1psSkRlN2VQbGF0R3FSclRXRnJSLVlPdDRkb3ZTZVQtSU15T3h6MXBFT1lFajNySk5zQ1g0YURzNXZZTUo1V3NWTjZuV1RiM0w2MlNzVXRrMXFVSWdQdDBxTldJM2trcXE5QzdQVmpVZ2tHWFZnN045c2dJSk8xMWI?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-20",
@@ -4589,7 +4961,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2NhWE5GU0ZfV2VDenB6aTJxWnNSakFzdkdRdFhsV1NhYXhnSlEtSkpxMEZXNWN2QndCb1hSSF9BMFRUM3pTYndlZ05xYmRwdXA0WFJNZlRMSzkyRVB5bkNHcUNlUmFwMmc5MDFrOWRVZ0hXenJSY0dCdlcwV28xN3JRb0VTTV9sWE4wTjRKTjZXTzJCUWkwN09VZFB5NzV6MFdReHFMRnBJc2FsME1IUXVGY1RiT0RfejlpZ2xqYzA2dGt3b2ZfcG0yUXUwZmhGSm9PMGlXVk95V1pUenBxNjRYZl9zZ3JT?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-02",
@@ -4619,7 +4995,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMlVGVTFBTHBCYlVCenZLTzY5dkcxdUJiMmI4bjI3SndITWYwcy1nd0JYWDEyaHFUOGt4bFRFSllBcHhpbDZUSnI1TklQVkIzOS14TkExd1VUUFU0LWJnV0Y5MFNoNVVOcDVKY3FRcWNrYXZaT0JkaVJKRVhmTUVidnhSdjNZUW9aYzJVem9ZcGdaME5MVTNIMzBqNjNnU0xHNFkyekdCaVIyNElJNlFSZ2dsa1R4TUdONl9QbXZfWDZtYWU4?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-10",
@@ -4651,7 +5031,11 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmpwMW5Bb1FPeGVBd3VIbFdWa01xQVJ4dTZ3V3F1X1hQSUh2SHNVRjgwTmZKM2xOOTQyS1lHdXRnSUU2RC1OckNHMGFzc09DRDBMQVlLN3pocHdTLS1Oald6UElVYjJHNjBLMU9peVM4WWNpb1VuR0phSWtuYllFM2tCcDc2ZVFWcFlCb2ZROGg4UXQwY050UGtsVzBFODRzdGkwazg0endIaHlVa0RFQVA2d0hFMzRVZWc?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-11-26",
@@ -4684,7 +5068,11 @@
    "https://biz.heraldcorp.com/article/10951388"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-23",
@@ -4720,7 +5108,11 @@
    "https://www.pv-magazine.com/2026/11/25/greenvolt-power-breaks-ground-at-its-biggest-us-solar-and-battery-storage-project-to-date/"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-27",
@@ -4750,7 +5142,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMTc4NjFpLVdfTFZ4WVRIMXJGMUZTWDFjallKZmhaNDhCOUNFWlp5WlgwVW12a3dmY2NWcXh2d21PLWktZ3lUUnFRZUZPaUZIM0ZqS05QTl9qWXBoNWdGT0NzX0pJMVkzY1RRc2s0bE80M1doa0wtUTVobm8xd2txTjhKaHhQMFlqQWJickhudEJxRFVWQ2pNVTJNQy13RDRiSTlKT1pYbk9QaWZOVTNaSEpiMDFpOVh0VTRmS3hySGl3Z1Znc0RjUVJNQ1RoODFqU2U4UzN3NHNTYzl2QTRRUlVUX0NtSXh0VnZVRHFSVlhPcGhOZTZLa3Q0c3p0cnctWmZKemt3?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-22",
@@ -4780,7 +5176,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEtEZEl5WWw5ZFdqeE9rTFROUG45RVVzZ2JsWkNXREhCdTRmNmR4SFFQYkZpZ0YzN0xmaHE2NnhjTjFyRzkxdldXUG52Z0JSZVZxT080TUtBbzh0eG10QW9HdUdQSjhwbkR6dFU4NllKYl9tMVFQVGdoMURKOGJFTWhIemZCNy01T2RVaGhBSVlTQzlKOWdpWjhRdkc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-07",
@@ -4810,7 +5210,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjhSZ1hQUVdtQlRfYlFwM0p1eVRHWHY4YlpXNXB0U1YtdDdXalZhLVI3VWo4ZFR1V0NmY0dzOTAyTG9CVElGS0JFM2pTNUhuZ09vQnRLajZCYmRjVTRqY2lUbVNURHpZcDhIVmdjd09MRWF3RmZockpVN0J1SGcyQVh0SHlCWjliTWg0ZmV1dDB4SHFQMFUxWl9tamE0Zw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-08",
@@ -4840,7 +5244,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHp2ZnFsVmlra19nQlpxQWp6dnVsd1lJRUp0SC1MdTV1RzNmT1R4MFRmajE1bG5UeERjdlBlUDdqRFF1a09kU2xTcVBMUklwbTdsbTZuNzI2M0ktM3VObmhtLThZZ3poS0dTVFNzNDJhMzUwUmloNW42OWljT09LMUxtVVA4eUN5RW11Mg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-15",
@@ -4874,7 +5282,11 @@
    "https://www.ad-hoc-news.de/boerse/news/nebenwerte/metlen-opens-330-mw-battery-while-metlen-energy-und-metals-stock-costs-eur-47-75/70328865"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-02",
@@ -4909,7 +5321,11 @@
    "https://www.finanznachrichten.de/nachrichten-2026-09/69717200-northland-power-inc-northland-power-closes-financing-for-two-battery-storage-projects-in-poland-399.htm"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-30",
@@ -4939,7 +5355,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRnVYc1lWMlVuUG9EQ1dYOHlpVzFac3JVZ210Z1NiLWJYeGFXYy1LcDJ0ejVWcFFtTll5cGhhWExoaTl5VXNhdlFrSlpJUG9sdDA1WkZzWkh1cW42YkY1MkZKNnc2Umc0Z0ZkOTlfU0F2SEVBQlhBczB4ME9oVTBmS0pxWG16X05xc2hQS2JsRGpCN0l2aEdHZVo0MXBXb2oycXlQRUtndXNLVFl0U3A0R2w4eENSQnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-07",
@@ -4969,7 +5389,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1R1bS1tV21JZUo5NzdLSktMN0NJNjVFZ2dfS1loT1ZYNjRKMjFHV1FMNmw0dGhBUUo5QzlCeWNoaHpuZWlpMDB3RUc2Y2pDMW01eTFFa211QjA4MTR6c3VYcW1xRkItT3hJeGNZMFJCa21ZbWg0ODA4czRsam1Jdi11MGF2Z3J4UThPelk4Y3RWUWNBM3FRTlpwTG8?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-28",
@@ -4999,7 +5423,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm5xcGs2akg1MktndS1KaHJWN1JMdlJlVGpSSWgzMEJxR3FkNm14WDdlekRvTDFyQ0Y2czVpWlVlOV9qSDIzNkFvRTFtM2haLV84QTlYYkdYVlRuSzhHYWlISzY0S3lCbk1ZOUpqa29CdTJVMzg1UW1KemZ6bXJoNWNsbHRLRUtEVGlRMUxXM0IzaDdPVVptNFN4WDZlaVljSWc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-06",
@@ -5031,7 +5459,11 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUFRZmliQkxNc1BxZVh0ZG1mNzdGRkFzamlHOTQycWt1bkVzOUxWNkVjNDJKYUttbkJUdE1FTlBnSV85LVZzU180VldOVXdlYUJ2Z0M1T0FDbl9XZWkzSklSWUpZV05neFlBNXVTa2pnRkVQZFl1YWdlX0V4UE5qRGh3LVREMlNQN2FKSkJB?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-15",
@@ -5064,7 +5496,11 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEhyc2M3dzE3M1Bma2ptbWNlVXBPMVFSRnRnSzRzeDZXQ2hkWG4wSV8yQm1xRG1vVVR2UFBaVFZrdEVWQkFjVGRNdER1cFpoRzZaeno2T0ZsbHl3bVFrbHhvUW5ONmxxcWtiZ3VEY28wTlJEMVFPZ0dlaUVtM1hlNmdjXzY5RjNUM0EtMVlsMlJmcGdw?oc=5"
   ],
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-13",
@@ -5094,7 +5530,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjlWTy1IWTZvRXh0UjR5NnVPNE1va3BTd1d6ZUlRVG1vWHVfc3UxM2E2dlRuM2tnX2FUNk5NQ1B6RTltWllCdzhfMW5WYW5wVGMxek95S3lfTkxfVXhXRERqTlhoQmdGa1hoTF9GUkY2c3FYeXRpQXZkT0pkZFlGSzdhd3ZBNS1sZTcyLVJCQjBmV1VyOVhEUnRibks5UQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-06",
@@ -5124,7 +5564,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0hOUmNndkM4Yjh1Q3F1TzVXclAtWjczeE13M0lLZjZqUmgtVndHR0IxVkp4RkdQV2RZeU4yV0lnSnJSVHZ3UGlteGpmQjk4Ulg2OF9WTkVrQkVkYnhqeURQa1I1SDUxVmc1VjdYdTZFbnRHaXhLZEdNSkE1WDh6V1JEdVpGY2Z1LUFwRHRlQnZCRXppWGx1RTdTMTAzMTl0UzFqXzJWSnh2TnRVT2c?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-12",
@@ -5154,7 +5598,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXUzcjhMdENRczhia0l4ZzNldUxnWUxPSXZVWlJsWldvLVVmYVpjb1BjNzFSaW1VWjZvbFlpaFBmWUFBRHhsd2x4ckY4Q0ZiWjFSemtZenpBRjgwQ0xVSlVSeVpPc2ltS0hJV2lnVHpxSDYzOGMzbUlsMEFEczhPNUp6ZmQtOVRWOVB1RFRrWjM3ZEswempCOUQ2eGIxRmxNRzFJVkZIbXRzV2Z1RmhZ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": "2026-12-31"
+  "money_checked": "2026-12-31",
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-12",
@@ -5184,7 +5632,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXUzcjhMdENRczhia0l4ZzNldUxnWUxPSXZVWlJsWldvLVVmYVpjb1BjNzFSaW1VWjZvbFlpaFBmWUFBRHhsd2x4ckY4Q0ZiWjFSemtZenpBRjgwQ0xVSlVSeVpPc2ltS0hJV2lnVHpxSDYzOGMzbUlsMEFEczhPNUp6ZmQtOVRWOVB1RFRrWjM3ZEswempCOUQ2eGIxRmxNRzFJVkZIbXRzV2Z1RmhZ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-26",
@@ -5214,7 +5666,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVlDQmtmSlpkRXIzd285dS1CaTQtWEl2MlJYZ3oyaVZieDNreVFIbkhwX1dsRHNLWE1vWHpNeVhLSzdrMkRVZVpudEN2YUhuaS1zR01sSEFRZ0d6ckJCbUxVQVpWekJmOE1rWmdhLUxXaU9BTnU2cDZiUmhoU01IOE55NnlmVlN1LS1vODZOcl9aUDhSaktUX29Bc3RMTUhhMk1ZbGtza3l6SUlYVTNYWldXdUJGZlpySXdWSWVMclg2SVN4VVhfSjZqT1UyVUlzcllKMmVxeTllQ2ZRdnRaSUxDMnZEYUI2cUJBYnVBVEt5SURWWUlPNkwzUTNPRnRiQUJxcm1Mcll0Szc0MXc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-06",
@@ -5244,7 +5700,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRjE3V2hRT1V1bFNVb1VXMk5HM3VlbzJBSnFtUklBbUh4OEpYREZyOWpSRE10Yi1KSk1VZ2RvYWQyd01qNDdERkctdDBhdENSWU8tclNlNkF2LVhHejJmSlAzMk9sb0VzT3VMS1l5eTloTUlqcFRnWXJkVDNreDN6R0VkSl9oNEJaNlpia3AxMjNxR0YtV1BxQXllUWVnOWk2QVJ6UkpEMzRIbWtGOUdHeURiZTJVZ0VKVHdhZHktZEdBZlFWTEV3akZTdURWTzRGOGJFOHNVY3BCUQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-30",
@@ -5274,7 +5734,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbVVmTDRLQ25Wb2lQT2hvTG0tcEswNVZZb3hycFR5dS03V2xWVkp4cGx3ZFltaTg3QU1PSkpoeFNuVm9GczNKR1lya3paWWhFLThzcmpFUkdXaGU1WHV5NjM0aU1YcmxxcERNdi1rMkdSNG1WOUx3VW9jSGhPenpjZlJUckhCTVpBUjNsdzJXYzN6dVMxVTdiM283Mzg1SmZnZ3lUbVpQSGVzT2poZzZCUF9hd0hrbzhUaXpHX29n?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter (headline only)",
+  "disputed": "status?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-30",
@@ -5307,7 +5771,11 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmMkNfSFhvS285U25VTl9aTHRPbGtSUU9xNkJ2Q1daVlpnUFBUSGJ2YlIyNU5oeFRNdTU4bnd5QWZTUFo2Q21yQzdfeElDNFJZc3NWQXdkREcxRTBPeFI2NlRBLVNxNFBscnYwXw?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-22",
@@ -5337,7 +5805,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS19vMWFIRl83STZCM3dMWDdBS1NTYWVudVZaU1Z6MUYtV0lZTmhyc1AwdUlzWXF4UUNOMVZyZ1BjLXFJMnB5Sjdpamo5N0dLVWpBb3U0a3dJWHBkRG5kQTN3TUJmaG90Nnh4QWZtY25Nb3pZRnV1bWdJY1RkNzZPdmdiV01DRWI0bVU3bk5tMHNpNXUzaUJKTnBQVmpRTnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-16",
@@ -5370,7 +5842,11 @@
    "https://www.industrialinfo.com/news/article/saudi-invests-in-2000-mw-of-battery-storage--361864"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-22",
@@ -5400,7 +5876,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY29meFk3Q1VmcGN4c0VoQV9LR2FFMy1JMzl1RDdaNTNjbWxaODAyOW81c1h4OU9CY3E5X1ZTOFY5OE9rQ2JwT3NIc1RGUmx0LWUtZzVUb3VVUVVyRlRCZmRwazBwQThQYzcxc1VTdnJFNTZBVG9oektXT2I4Y0FsNGY1T1NRdlcxVGwtM2NoQ05uNXhVZUp2bA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-21",
@@ -5430,7 +5910,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTh6bzNaYmk3ZFVhNVFQdXJXVG9jRGJVbTk3Rm44cU1OcnAyUlJBalZfSE11WmRBQ0wwRVNOb2puNmp2QndBM0JiUEZxREJFWDA2Mkprel9scVNlWkQyNmZCU0NfbkVvOGF3S2ZsSW41N25wTkNHc2ZoQnJOMjFhWmlmRDlVY05VdlEyV005UDFma1FyYzJILW1fb3cwVFJfVnNuVG82Nmc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-07",
@@ -5460,7 +5944,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzdVS0thM25BTzAzU3phVlRwX2VRU0tyOVdBTXh0SjMwWTNBSno2eF9xWG1pM2dHN3RKQS1qd21QY3dKV0RrZDFEMWp1ZkZtdFdiTk5HdTBHY2JtYk5SVlEtd1BxUjlWN2U3dEQtX196Q056LVEzSF9zZ3hkUjdTSllvNHMzbGR2QlEtTHFSdVBUelF3M2ZGLS1nbXlON0dKbHJuRw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-13",
@@ -5490,7 +5978,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXJ6dC1CWUtQd1JUMjVCeEFNQzY2aXBoZzNvckpvRUZ5bU0yblVuN1pTbFRWVE82enJoaDNUcmNqUloxXzB1aWc3a3ZiLTEweEF6NGlZeFRhRkZ3THQ2aFAyZHg5ZGpJUTZNT2hYTUs4STUxNE1xc1ZNTkVlUmgtbGJIWmlPWlJfUTh6b2k4YjNWeXI5a2h3cVBOQWhfTVA5TEhv?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-20",
@@ -5520,7 +6012,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPazlmSThuWmEta29SZEFNd2Y1ckl5enFvM0NwZE4xWnhXektKUDRFS21odzdiTGllSTRnWWNJb0o5aVFpNUkzRXd4QlJVVHZMNE5GZkFQZ0RQLVAxUjVNTXhGM0lUNjh6ZlR4dXdPbFozSDlFTmp4VGktaWNnenRJMG1FUDVwT0YwSHczNWVBR29QMmUtdVNhLXgxWnFIY0M2VUYxUXVzWF9jQkV6ekVXZ2MtSmZsV1BIRXQ5dTBwNkc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-14",
@@ -5550,7 +6046,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWjBNUTdscDNhZ3pzTFh0Nm5ERUVValdpVXhKT3BhVV9lbWZXSzFJM1lKRmJfYVo3RnNKMFpqb19zUF9jR01jQlR1Zzc2b0N1ZTZoT0tMc1B5UTZFOC1PVEhkeE5WMGtLdEFoUWcwOWplaFUySnZZUEpxb0pnemg2YmFwMXBLejJDNjRPWjlNRUZ4UkhKYzR6SWxaZjU0YXFCVVE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-02",
@@ -5582,7 +6082,11 @@
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkF1TmN4ZkdscmsySWZES01UdjdwQlYzSnljN2tfaURHenF4YnY1Q0ZNOWVhVVE5VlVQdGVuUHR0TlZRb0VDd1ZxM2xTOXVWT0xYQW1uVEFlekphc0swaXdNU0NRTHE2OVZidmRzQjZia2NaYUdkdElvUjh5NVgycFFUMG1GeURxeWhsdnB4aFV4RlE?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-12",
@@ -5621,7 +6125,11 @@
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ3labUJzVTk1MEVxa2VvLXd4Y2RMODJmSGdCZXFmcExwR2Y3cHdYejNQRVdzV3hFYXdCeHZjVDBrQVVXVDVyTXdVWkxvN1FUUWoxTzlFcEdvd0twMGlFZjhETE94SjZrb0dqZGRmZUdTWWR2LVV1eWE3M25LaEo3MVZsSVVUZG1lcHc4VFZCSF9qcGw4VVpSRmpfUFhMS3JSQW1rRkJqY3pUMUFYQ0NfcUxGUE5mcDVhMVFjVVVsYzN0X0MyYXVKWDFKcEc1ZFk?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-23",
@@ -5651,7 +6159,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnU0UXNqeEFyZTJvTEozMGNzNE1mWHpCRTdNX2FsaXM5ZnNkTUowWGNDYzFTRkdGb3RUUGw3bURUTUV1QThBRmhkNldoaFZiQVJpSFhscTlsTTRYTDdEWUVUNmdjNXk4UjU0SndXbjJNeXExdXVqeDBwTVZMVFRGblBqRTFhSDJ5Z3hRX3dmN3BzVDZxZWQwQzYxOA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-02",
@@ -5681,7 +6193,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeklkbDBrVDJrVm90WDlldERxcmtncGE1VVdlMjFmeFY5WDhlRkwwUUJDVWJpc1JLNHdFVzFpY19IVm1JVzJoNFpGRU5veEFONmo4TElOWHY1R2NLRXBqdS1NX3NaeGFQcDlfRC11OVdwTThQSWtEVHZWbXVZdE5uc2lhQjFFZ2NHZVEtUkZUUXVsb1JFS3ZmZms5TnMwdw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-26",
@@ -5711,7 +6227,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTVFTQkE5TTJkQ01WYU1xMkpjbmRkaEtuOUxTMG1BTTg4TzZNZW02cGJicHg4anlHTUNueFJ5Y3ltM1pWWEp0bjFZdzR0TmJ0czAwLUJxQXNsYVFyT1Bmb29tNzg5SEdFU1lUTkQwZVp0OW9ZUTM5eHAzS050NTRYOUJzS29Vamc2S1p3ZA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -5845,7 +6365,11 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2E1a0RsSVRJeWI5WmsxckZ4c0NuUWJWbTEwcXRsQ0FPamJLZF9EM3lIMmgwZDBMUWI5SHYwa2ZvSVNpalJGZEprWHR1THhaMVk1TDBrNTZFaFZoTHpXODV0dVpSazEyV2F4Z18ySEM4NkttbnZ5MnY4aUNkOUNNd2NMMDVzTy10NDVwdW10eDhSR09KRnNCMg?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-29",
@@ -5979,7 +6503,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2RsWXpwR2pLdGFMZjdOcDQxWUdkOWlsZHVyS0t3c1k2VU82WHdJMjBLa0J1Rk5XX2J5LTFhTFZ5ajAxZkN6eFJJTHotSWg0X2pvaExIVjJoemdUeGljVy1xaFUtM3lnNWtsNXNTZ0NsWWx3b0JVb21WSGt3SFhhREdQTGIzUjF1Sl9Gbk5xX2Zzal9NZzZjYndGTXpUYnhzOGVNYUJwMzhrOC1qSTlYOER0SWxIdERYYTVFa2VMV3dJVkg0dVhsZ1lmSU9ROW9faUZSRFNYcnFVQQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-30",
@@ -6009,7 +6537,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMnprQUZYNk04cXpfLXctcWZxcDhWMVRnYVRueWEwbTlRamFXVnAwWFlRVmxELXF1UDVRWllBMnRTX3h1V2J0eDdyeFdaT0xwcnB2aERTM2hlenprc0JMR1pkNEtzMzVscmJNZl9vT0tGV2lab1pibjcxQVRlVTU1Y2FhRmloZng1cWc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-15",
@@ -6039,7 +6571,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjNoOVFDTmVpQXkwaHZ4RVVHMm5GMnlvVnJ5a25MT0F5QXlFQ0UyM015bGd5Tmp4QzFMcjUweXhWNWhjZjhyY1dKZzFhQWNyYW40TFhERzRxaUdfbmhIdV9xRVVES3AzUmprZmVTdTdtTUw1aTdIdk9rWTh4SXEwSGFYTGpaOWhSWnJIM001YmpOZkVfLWhWYl93Qm1fcTN1ODdMRg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-26",
@@ -6069,7 +6605,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlU2TFVPNk44ZjhlYTNsb0lHMG15U255cTFYZTk0QnVtcjJpejRNQXRnQ0lKTml3RkhEaTkyNE1OUnludTM0MEFrNjlVWEpxLXNwaWxKZ3MtVHpmYUd6OEFLdTZaNk52UGEzdXZyN3NuUm53ck90S3ZxQW1SSWVsYnlfU1F1WUJlX3lBdDlJQ2JMc3V1Uzhuc29wZVk3NHZ4cEtvZWRTUUgzSFJHV0dCWnVPVS1wM0ZqbjZVcTduVHBGLXJ1?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-20",
@@ -6103,7 +6643,11 @@
    "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFBKTFJSQ0hNd3BBRGlPcTh0SXF0aDdtOHVsSTFDeVpvOVQ2UFd0Q19BTU1IMEdKMm1McHhDMDNJMHJrRWdBc1JfbDdRdkN0UU9qZkNCXzM4enBxdXl1Nkk5cGJoNm9uQm9RcE9QNXRLSEh1d2V1c1lHb2VIX2NmcmRJb2hyT3lXTWdPWWVxZk9aZkYxemc1d1laVVpWZw?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-09",
@@ -6133,7 +6677,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZmJvczRfZVJGN2Q3WUtVdnV4NlNwRUhaaGlhYld6UzhLcm5SNFFjV1dWRmg4UjFrVUdtRm5ETTctclI3cklYRFB3LUlLbkJLSVVSc1dkZmFJM25NYXM2OEtZbzRDdEVxTk1CcXVlUEFWdm8tQUxxaUF4NUdoMF9RS1VzNW0xSUhibi13Wlp0UlVmYW51Q0E4ekhWczlyTXl1dFVJVnpCY3VmUkplNjBfV0NlUUVmaF9kVHdiXy1laHFWbEJH?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-06",
@@ -6163,7 +6711,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeFFPeU04NjI2OUVBemRiVXVCNWZxUnctOUdDeFZMNXNZby1Ea0lHek1ERVBSNzV5cGFiZkR5d1lEcl9JUmRmUHdaSW5NSnZDTG92c19hbVd1WkF0c0k1UHJhLXlHc1dZOTBvRW9fUHVmRlhVZnpZbXhDbml1N0F2MjJENXlQZndjd1pYbDRDZWFzdS16QXdzbmdCZFNvNGN5d2o0Rld6MHJZUk9RY1ctcTJhNzJlN180V3NPNEEtMVNCR09sNjNpbnlWSmJNTWg2UlRsM0QzUlpuYnRZX0g0?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-26",
@@ -6193,7 +6745,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEhyaC1BR3Q0Y1pnR3VkZTRhU1VTMmNLMy1MUk9ha0J4U1ZnYTJoT01sTmdkQWdXTklhZGhtODNRd2FYMFRPMU5DVTdNSzg2N1Y3ZXVUX2NRYmVIX1NUT1RHUDYzMWhxTkRLU2pEbXBOajY4b3BWaFR6ejJNd1JjMTFwc21wLTFKSlpRc21Ic3VEcS1TUHktSjFCajdHZ0pNcEEtQVZYT20za2ZOcmZIbkdCTENmVDlhU2wtTFVHVkEzT3pVa0psXzVB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter (headline only)",
+  "disputed": "status?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-01",
@@ -6223,7 +6779,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1JhZlFJdkQ4M19BTFg1WEdGYk9GRGNjRWFNNHNPQ2c2d1VhUWxzZjNVYXBuWkNHYUlBaHl4c3JFTC0xd0hQSDB0TDVReVhTSUxXYzlEUFR5M3pqNTNTcG1FaHR2eTBCYjYwekVMdHBDRXNBQW10R0tVQ0tGZ3hCQmNCUWhNUHhHcmdLeDBnTFNBUUNleUc1ZQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-22",
@@ -6253,7 +6813,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWE5GQmlTd1ZkZkVOUHN4eTJoRTNtb2dSM1Atem9iNWZxNzl6NEQzS0RjTDdTQ1NJRjFBN0lpX2tBRllpZkNzbC1PekZBNlowQV9fNUFDR3NJUWFUN2ptRHVLOUx5ZE1kQVp3TTg0QVZyLUprc3BYcHFfVTY3YjMzblZHbFlyelc4T2dhLXhtNFF4dDh0RUwydUdnV3NOWUE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-22",
@@ -6283,7 +6847,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXpwT0tqcTJ5WklsREdsUVdMcno3RUF2WlFNVjRnU1Nyck1MU1NiLXhZVmVET0pWNkdLQ0l5bzQyd1k5RTNYQVBNR3lkZlIwME0ydl9UVWZhLW5CZGhPVVdicDIyenI0dzFOUjM2SFNmUFppT25LZTU3ajRMeXY0NkZ3YUR4OFBWejVxY2hFRHJSUU5KUmtlRUNB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-15",
@@ -6315,7 +6883,11 @@
    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWJsY1ZxOU5tdTJOWkUydXBFWnNNeDh4clhOV3ZSUEtOQk85cTdtRGY5R0RQb1lTZm4za2otRWRJSHVoVzlFUkY5cmNmN3QyNUNTMWE2bkVJZHBscVItak5Wb0NFRnI1M2NDWTkzdFpmclAtX3NZVXNxSXJhVUJZaDI0SUJOa0dTcDR4OGx1cjVVOGthMm9MUGNlTllGbnVja09mbmM5VDRTc2hFVl92UnQzdE9UeDdDbW1nX1BSNUJwRkNuOUNzel9kRnJ4NllZUWNNSUY0eDR2MFBpWWkyU1dvMF9BeTUya3lkNi1R0gHzAUFVX3lxTE9EektnbC1tZ01MN0NLTXQ5MF9LbXFXaWMwRTRSSWZaZ2xTTUNsSU1QQkZHTWVTNHQ4d1Q3RFZCQl9ocGdQZWNXNmZSQnc2aWc0UnlxaDJHcEVOMnNUNWNNRGZXdXZYY3hTemFyLUVZVFIxc0dIaE5LS0tKQXF5UG9lQWZKdXlIZHJzTWhSNUZ6a2RIckY5eXBpWUs1S05WVEIyQlBPY3ZnbXFfQUpoVkJCVEUxamtTNWpTemhRTjRTbzBBSW9UV0RKVlNVcVpKQzM3aFJUckltREp3dmJQWHpyLUdIclRPdEhxM1JhTE1ueVlhdw?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-13",
@@ -6345,7 +6917,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelh6c2VSZnZ5VGVBeEg4QjhNTTFnaVNNQnhBVUFYUVBzT0xkS21ZUHc2VVJLb2ozQXVVNXpKNHRZV29MTWZuVDhPVzRRRVZYeng3VzBnSm1ER25rM05kTDVoTV8tSGwyOFZ4YXVnZ2lOYTJJcjJ4X2ZITWFkTVpEUHpOVGdLU3N4TzJOc2ZLV3dZR2RaREw1Tkw3THBONnZrODRBN3NpOTdTdkdZZ0EzMFBxd0RxSU1lSHBZXzA4QzlxMUU?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-30",
@@ -6375,7 +6951,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEpDc2VjenhkNzZKNUswY3NJdzc0YlN1QzlQcFZfMlo0NTdBcUNBcmN3QmpaMlA4M2UwN0hsUTFHdU5KXzJiQTFZNWNzbnZjaVotVWJpVkFHbVFUaXFPZ1dkMlVUc0NsQUx4ZnZvdGdUdUcteS1VaGRKMmNiSVJET2VNb25kQ2hZeTdaeGh2UFVvcmcwa0xoTHU1bkVIT2R0OG9Pb3BKeUtTQTA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-14",
@@ -6405,7 +6985,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaFBEUlZzaV8zcXJiSEhjRHB6UHdEeDdSR19yclRVZmgydDBFY3VnRVlrTHc1R25IUHhhak5iQklram5vNlY5Y0xFTWs5b2dtaTlnd1lRREN2VHR6b004WV95UTkwRng2VGpEa3QxNl96bjZPTUVwZ3NKcER3Q3pPdURqSy1MZw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-15",
@@ -6435,7 +7019,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb2drZmxJTmNkNl9jN0ZqbUx4dnh2bW1EaUxneHNIbnVITTJJeUZPenJBNk15enRJUlBBamZmb3Y4Um02NWpSZW5MNEJKQnNtNl9CQTN3RE44TDJ4ZENoT2NUVDJZMGt6eklhaUpFQzFpZk41ZVdxQjI4NnROTWlQSUhjVWhlc0QzeWxkS09qT2w3cmNSNXotX2VYS3NFRk5OVWVFVDAwRF9qR2E5eEdoaU9PQ0RYTGgxeGZlWmthcnJITEV3akJGRkxhZw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-19",
@@ -6465,7 +7053,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalUxUER6ZUdTWWZqazByWDA2TWJmRUhqNmVXU2VZTWt6OW1IRXZhR3pYUzNnakwySlNBc3V2MWNxM1FTdTVqZTFQQWNfM3UwUllnbmJjZnQxVloweVJLc2Z5NG9VOGpwTUoyVVFVM0ZIcy0wM1N2NEhWY0RiOVotNWp5ZEdmV0tqZ2JjNzhjTE9sQzI4Y3FjVFR6QzI0WGZqRVZIb0YzTm1pOEFOR2lGcUNBUFZFazhPMnB3?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-27",
@@ -6495,7 +7087,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3FjWTRORy1kRmFiWjE5QW9lbjI1blUzbkZZNVdoYTNCZ0NHMGs0X01yX1hPMnBUMmZMcjhRZWxENWE1V3hPUWNwblJWVVg5c1g1VG1ZV1cxYnBUUTNrWmRRTnJWTzlyM25nRFdLY2Q1Sm92bHRPRjVDc1pUcDV3V25mX3E0YTFEZ2ZLWnVsLWd6WDhvaTI4WTUxdTY3U3c?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-29",
@@ -6525,7 +7121,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUNGMTJyNjRURVZ2SkxHZjZvSWNlWEFtcGNXaWpVX2EwVGlNeUlJSUN4emxJQkpkV0V5U2dxSlZtenRXbGVORzRxZkhMbDFKNWtsUG5JTDN0MXdidGYzNGpnVEpIMy1DNDNXekRfM2Z5aVRRd19zRDZSd0pLanZIejdfbUNWTWpRY0JjdUJJc2F4S3ViNTRydA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-10",
@@ -6557,7 +7157,11 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnNrNDBuUmEyOGlPT3NlSkRIMWx5UHYxRFh0VFM5SWdOU1JHSV9xN1RQR05ObGRGQU5RNDlZRlVpMzlORGJZV3Qyb2NRMXNhWmZ3cmF1WFVuaGRIS0k5OVhkRWY3LV80TTZET0dVOGtnX3JRc20zcFpKdElsN3kybnA4QzFFYmZMa0NMQTQ3T25ITzBNcG0wNjFZNEZXdlY5WDU0?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-10-13",
@@ -6587,7 +7191,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeld5M3BZcEVLN3RsbHFaNEZWM3F2aTRPRjRBVV9YdUllbGM3djlXZ2Z5MV9FcVY5VXBUeC1lMnh3Z1pfWVg3X1JQb21BSFFMOEZ2TVJJMUhfalVOaTNfMEFDU1hVOVhIMk5YVkkyV2Q1V1JsWTduX0ZySkQ4cDh6UmRQUERoSnJlLTNzcmNCNnE3bHlSYi1Ucw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-02",
@@ -6617,7 +7225,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVkyQi1NTjNWSXBTTEh2b09fVVRfb1VyUWNQY19Pc0JnOGkxLWI2aFRXX1dzXzR6RndKUHJyQUdZZzlVVHM1U3c3cTFUck5VSjB1R3pnYlYzZUlPM0F5ZjlmRGgtUnhhd1FNb054b3BvVHNzZ05xcU1WUHp2REhqM2ZIXzR2Y0ZDSUVNOEt3SFgySXRBR2U0Z0QzR290Z08zdFo4Y19nYVVzdlZF?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-23",
@@ -6647,7 +7259,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYlZGd0FLbkd1Mk12bW1HNXBoZjZEUnBjVURoR3g4S3Y0ZHpRTzdYWmMxM3pnRGdOMzdsZndyZUcteGdTTjJUT0ZXbm50MmJSY3pMYV83Y3l3QjVWVWs1VWdfNW15NkVVQ2pUc1NOTVR1X09ZUDVsRTBZRE9Fb0kzQWFWWEtodjU2ZXlnODhUTmo5NXZhNnJianJ0TWhEakZSTURZajVnS0RPaUhXWE5oV1IwU3U?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-24",
@@ -6677,7 +7293,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYm9WeWhKNFdTa2R0bWwySm1CQkY1Y1Q5b0VURkgtaUpuN2NoMG9oUHJOSmdvVWpHSHdIVXdNSHU5T1JySEdvaHVEaUp0emt1S0w3b3RZci1xb1FCMTNqY1QtWEppejd3cDJiU2RWV3hnMTh3UFBNTmdRdU1yb3JZVVI5VXUzUFZCbzRCUXlJREgwMDBJcWlIMldhNldGNDZLTS1vbFhiZGthOWxnU05YUFFiTGQzcEttUXhHUnlCdGRxS3c1cWxQRUoxUHNLUQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-29",
@@ -6707,7 +7327,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFBBbklFYkVWTGRTb1NfOTd5SVBXV09TRE1DVlJkTVEyMkF0TFk0VkdoaVdWM0taWG9NMTZFNzM5OVViTVQ0RVNZaHNxRmgxMHBVVmNlYURSVjVIQnNRcmdWRGZDc3dIaGU4TWtxbUNwcFJPUFpCWjRsS1dRUmtwSXU5Wk40TlZOY2tiRWNkUTNxUFNzU0xOU1BmRWtycDFoby1UZkZsRVZMaEE3TXplVElR?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-01",
@@ -6737,7 +7361,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFRnN3VPMktVdm9MdF9IaFpwLVN0eHZ2VXdXZUw0eGltVkoyb1BKUVZ4TW5MTzhWZk1KbUNwTW5ibUZLY0M1VXIzREZoSXA4YjdjY2EycWhSemhnY3c0MVh1dlFDdGQ2VHdPaFdaX0FJSHlsNTdMamlvWXdmVEZXc3pCZGdKSDRURUVWdEZXNkN3MVJpSFZKT2xoWktrVDNfTGt6ajBzd0tzVlN4LUxyUXhB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-11",
@@ -6767,7 +7395,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSXpLNmROMGRBZXhDU054UTlFRmctTHJJM1VFMXJkTzFOM3JfVzVmUzBhV1pOaE9idUg3SEtvQlZzWHdzX2lyeEdPbERiVk5jSTY4M2Y3Qnc4TGhDeWZEZ243MmJZcTZyNW9IczhRVUNxLVBYSE4zeEU2Sk1lSjdXNFhJY1kzSGlhOVBEeVRDX0pvZlprNnNMR1RUSnlmdk80RU1ES1Bra0VxTWppM29mU0hPaXV0OTFTWU54TF9Eaw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-24",
@@ -6797,7 +7429,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNmw5QkJwdTYzSUJjTmVmVHlheVFwazlaanJoc1lZZ0NZdGlIaE1Wa1g4MWlmU0xMNi13cU9IVFFOTF9vNW5LT1I2OWpEeW4wM19rQmUtOHFVaFZJa0dZME5jTE9ZZHV2QkY2VlJIOEFoM2k0M0w3eWpvNUFVT0x6Z1NMSWVFdUxpQnlCT1pla1ZfYmpITXEydlRR?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-04",
@@ -6827,7 +7463,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFRPZGxyUTc5RFJpT3VydWxYZEpFeTNNbzRSV2lRQmphSFY3d1Foek12UVNMWkZTdmRycHhhMURvMUttQ1VvWDl4UnhXbWxRM0s3WFhtblhtRktJdHZjNWNSNE1JWU5TalZvLXRlSjlFXzhMYUhYX3REMWgtQ05RaVBIblhva0dEWVJZQS1DOFg1RUJFYXdtT0o3MG1jcW8?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-18",
@@ -6857,7 +7497,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd3hKbEZ5ckxhdG5haFFlUVZhSWVDcDNyWUdFQ241cHRzNlEwaGVmcE43ekgtbkNPY216R3k2NzdhbUp3Zlh3UjdHTlNMOEdKY3REczhIQmsweldfcnEzUDd6c1oxRDdPWXNJaFNNS00zWk50NldNLS1wWnhQXy1WaUVSUlJKX1JNU3k1clhBcGtNdTBlLXI1dkh3ZEp2VjBQQXl4TXFJNTBGT2Y5Y2tBSDdnZzBSR0ZGeVE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-03",
@@ -6887,7 +7531,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFoweHVfLUtMa3ZiUjVqOWdYN0RtaFI5ZXZTSW1Ldjh5emtUcVNzeXg0Qk1FRlI3eERGV2pqdERnT2JSOGk2a2pSRFNsY3MtYUJtTTVfb01fMXpzcDY0ZmZCSkZpNFJXdG5WX0I5Q3NRZFVNMFh1SDRPYnZYOHY2aG12V0Ywa0ZLZzByVzRwNHA4SGRsbms3b180MFlVbXZBcE52Nl9Wa3Rnbm9QOGVjNkVyMThlSWlLNi01eGJaUmZQVDdFMkZBRjhZVnNmMlVfbnhUZmFTRzY2WGs?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-22",
@@ -6917,7 +7565,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlBmdTNCVjRwc1dNUkp3Ym1EV0tMQ0lxMFRJUmRGN0xmSGxoUi1VRW5KWnBwcWRld2JxcWU2Rmppb2I4d2hKMnFGN2ZRWGg4LXFiZkJKT1k3OTVTbVRmbENVb1hmWDVDU1B0TFVhdjZvSU4zTUVnR2ZSa2tjQW1uWTYwSUFNWjNqaWhxOEJQc1JsU3VPd0E?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-11",
@@ -6947,7 +7599,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ0dLQmpZZ2lPUE5rZXRxbXF2YWpjYlI2cEg2NkJSRzg3VGpoTUV0RjFJRXNRaEctSV9sSW91bWdaaE9Lc2h3WXhaOHcxWVFCQnlOOUZINVdvOF9LZ05MMmFDQzlPcC1qZWZLUVNydVUtcnc1ZkdpNlRsRllsYlBkRWx5Z0YtSEFXYVBLMXYyUmVvbmFRSlNaNC1B?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-01",
@@ -6977,7 +7633,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEVoX2tiVnBjeE11SU9Fa3ljN0NPMEdILU5jSnItdG5Db0FmZGtFeXkyeEVrTUFlVkZJYTNZVzIxb0RtVnFxd2h0YXFfaEs4MVliZ083b2VGdy1zZF9SYVE5d1FlYzEwT3AwTUtiWnljRjdlNVVfUUNRZldWREJnYU9UdmZidDJpalE1QWNucVRVd2FFaG1ta0tJWFpzOG8?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-11",
@@ -7007,7 +7667,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXhsS25ZQ240YmpuVUtINWdad1A2YmJ5SVdGemprRnc4U0d3ekRDcFg3SUtTLWcwdFFFaE5IczNNWTdldHB6YzZrMXZFT0Nha2x5YWktcVFjMnByZWphUVp6d2tJVFZ2aWtGMHE0Yk91MkkzdkVfT2EzdExzdFNLX2NqTENSV2tsWUlGRUh6NDNjLUNRNUdJc2p6bGs3dDBiNmc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-16",
@@ -7037,7 +7701,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3NxUngyNHJpdDh6NTAwWHhYWWd4NDROYXgtUjk0ckNvdTI4RTNUSXYzM1llRjFBZHVoS1FVVklWaVhiYWJYRzA4dGMya2h1VzdxcjNVdFJCQnRNMkVjNVZvdHlLSzM1dHhnT0pYbVl6VkljNERVYUd2TDR6UU40RFJPMmpSLVpjR3ZvcWdpZjI2MF9KdlotbWVzUUpBc0lLS0l3V0Z1ampiMV9iZHh6ZTJ5R21KWXZKenRYYWYxZnpKNDRuSy10VGlTMGdEckh5NG5N?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-10",
@@ -7067,7 +7735,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFUxWXNVa25vV1lEdm1ReE1PME8tUF8xLXI3TTQza3M1dzN3VmVpaF9keHlNaUc1d2Jpdjh1c3pvTW04VmFKUnFsWmw0SGk1WlMyMzliNktvSWlVQUp2VHF6SEREYXVMc0VqaUdPZ1VCVzZuZWFZZU0tSTdSUTN5VGtEUm9UX1VyRUpVbVg2eTJNOFJ6dW1iRDhFX2ZWdWV0WkwyTjY2UWo2djRlcThR?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-16",
@@ -7097,7 +7769,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2xCVmd4OFhwenlzR2ZjZ2NPQ3J3S2VTV0xzR2tiSjUyc0pQd0tQNWtTYnRxYmVqZkZ1UkFTWlR2cnV1cWY5ekowNnI3N0JmcjdWTWl5cVhOLVZQMXdGQTFJOEQ3eEhTNjMwSVRUYVp2eV9VZ3Y3VGhWN05VMnp3WTU1UGNzcWRoWHdIbTdJMjBWRHhEMVNnUmhLZkJsbm1NTnJYUjNiaElFaTRSVG54M3VES3kybEF0RmhyR0dFT1hlY3c?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-22",
@@ -7127,7 +7803,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPX240cl9kQVFRbWNLdGo0MWQxRW5vTEdqWExFclJDTXZ0am41UTFBRDZPaU5wXzY3RU1zbUlZUWhjdkY0QVBOT2FUMzFiXzF0SzRRSXNFaTF2TVJnLWJZN01SSFpBR2xoYjU2WU9XLUFvWEN0YnYzbW1RUFgxUWRIVjZtTnZYSmVkdGZPUXZ5S2NqaFhpamZEWS1vMzRvU0ZxUHp0dzlwU3dLOUJKT0pIZEFfSFlTYlh4cjZRSmN0a0JVSWpGemJTNkszVHVWUWVVakdFYTFKUjhqUjBUdlJGZllRMS13cmpoRUw2WklXcXp3TWlHWVlXdkFjSGlOTmJt?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-05",
@@ -7157,7 +7837,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2dsVmNicmEtRHA1ZERtZWFUUm9nSDhYTC1kTFotVmFzSmpjaW1RMDlhejFsMGlUME53dWo3TFNxZ0xBNjZDa09vUm9XZG1SblIzNGpDOGtHbjdaYnpOVjhDck5wS0hYbGV6bjZfRWRudUtZbm5pVWhrYUk5M3lJQ1llSHIya3lrQVkwQkJMczNvRGl4VnJaMWU5SWJEbXlneThkVmE1NkluaS1PTUNfVTluS3VMR0I4eEh2SUhqUzh1TF9mUVI1ZWYzREluZw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-22",
@@ -7190,7 +7874,11 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjgwb3Q2cVFabUVZbEVQV2JSN2h3Q2RZeGtJcV8xUGtmbDhpZFJoSF85Rmw5bU4zbTF6alE5bjlSSzNxMWNGWHBBVDdGWkMzRlBHRkVwYUQ1NHRjVWFTSUpERy1TNXk0bnFJLVBhZVJEX3pucnp4YzlqV2xWMmp2bURMY3pxYUVIZW9YeXFqZndWNDRDTWl6eUtqX3Zldm5VT21tYjFpcDZZa09IcUg2elBManNZb2RRNVF0aU1TSHVCUWlhVmVPYVFPb3TSAdIBQVVfeXFMTXZIYm9xaWJTRDRMWXNMeUltT25YdVdBbkV3RzNTR0l1a0hfOFMybnVLX1A4akstYW1Tekk2MDUtQnc0VnVuSnNaS3J4QTRraFJpdUFKSmRGYk8xMnpFVy1kSC1kX25yalh0TmgyeS1XQktXUkF4ajYweS10bkFremR3dW13MGJjLUVzaFVkUWV0QUNzY1l1dTR3cU8zbGdwS25QNnFtU0luS0FueWs4cC0tVlNxM3gweXVscmJvekxrRlJlMUZKZUZKS1ZnaVZvRTZR?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-18",
@@ -7220,7 +7908,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzlaS3NOYlJBbjJQR1RqUy1ZX29OU3QxYzlBb3FLcmVJWE1YdzVLaTRIa2pVS0o4V2dMMW9IblNGZ0g4enUtTW15M2dDWUFYYTNjZzMwMEUtakpJOS1iRG5YVnp4SURyNDQydVZKcGsyVWtNaVhSTlFZZHR5NklieklfSnpxV21DeVE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-03",
@@ -7252,7 +7944,11 @@
    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFFpNW9KWG9PQi1yam8ySURkd3JIam5BNnFucFVjZjQtV3dPempRRE96ZWVrRGRHbWd2ZVBfc1ZfRGpwc21QNVlJR3IzVWtuVTRRc2M5M3ltV2kyYUFacVJHMmJtOWJkd09nbm8wVUZ4cFE3bW14RjNnZW54UUlWbUVua2lrYkVvbndFV01RbF9pQlVBcTZVQWRoUmRna0dHenhNVFFYZHlycWc3dF9JUWdBUExPSmpZMGVDRzFXYlM?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-31",
@@ -7282,7 +7978,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0FpYzBFZnlMYkZoTGs0dXROUEN2YkY2MkFjTXFEUm9jOFowZERTUmZ2d3liVFpBUmdRbkF2akRCWjJfTW1mTnUwWGxmWTZKb25fSXdlblhWR1J5RnYxQmNPWU4xUHZscndOQnBQdHA1c3N6eENKR1NRVlpFeVhPdU5wRzV6eXdtalhCMjluUXNxT0FxY0FtaU1XeDNPaHEtU1hMcXlIMnhVUW5waWZIQ1RTb2xBVGl3Mk5NeGNvbm0wYkF3WjhYTzdZcUsxb0E?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-15",
@@ -7312,7 +8012,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUsxTGFVRGNfcWdZLWNnenFpLVN4VHh2Z296Y1h1elFSZ1JBN2NWNDE4THQ2a1l0NFJPUFY1dGhZSE5RMWFGV29fWl9VZV9ZVWhXZnZoR0NUNFNiRzRSRWRuWVpPOHBIVTFROXZ4Mnllak91VFItOGpqWkxCdE4xRU5nYkxYUDdEM3VZXzF4YkJiaDUwQnZrdUVnZ0dIQWR0QkhLVkFLOHBMdDdjRkRzU2E4V1ZlOUhSVzdmTVV6WmJrOG5iNzYtajhWekNqeDNnTlE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-16",
@@ -7342,7 +8046,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT1N1RDNwRi1mUjh4S2ZwVEFvR3ZmeWNRcEU4WjJMdndWeE0td3BPOG8tNWtuc1NxNWhNTXdUY2VKWS1YUDJVUTJOeVN3U3ppRDRRamppVGhuVXdZZkFoMlpmQWRnLWExTHJsSnZFMjI4N0tYY3NDYkRlRmRRRkk4cWRtTU9DbTFlV1NnaFNxdkhIQldob1M3STJvQW5nN3lqQmYwaWJuTXAyUUhhMFhJTk1WSzRfckJqNlNXeDk4eldlMmExanFj?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-12-30",
@@ -7954,7 +8662,11 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMENCWFVwY1gyZ0ViVml3Mi1sTHFXZW1YOTA1S0pzU0JhUzVPcnRfaFZqOGNlOWNZWmlOOUZFV0lEa0ZKZVNGQnFFU21KTnlRRk94QWNoR1JmZFkxMENQM3R1NDQ5YkdmZE1GV1MwTW9FUUlXeVJOLS1TUlZfckRlRDlNNmtWNEw2Wk45NDVQN3ZxZGcyZ1FUdG9waFZLVE5VQUZYMmVRTW9kcm9yMTU3S3MzeDNHcmxudThPREo0Zw?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-21",
@@ -7984,7 +8696,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDRCSVBjQWUySDFyZS1aZl9mbzFuNDk1Q0M1MXoxTFB5aVhXZG1vLUFNaGQ2eUg5RTg4ZXozM08wc2FDYlI1emFKTTJhWlotS1pkTi01R0ZVWTB6cG15NDhfRGtWUDNCaVFOaTl3N3htcGR2X05RRnl3V1F5WTFqbmNuREVvSWZJSHIwOVR6a01ZTmdUNnd4TmNHQ3B1VGxoNEF2azdIRURwM0xHdUE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-14",
@@ -8014,7 +8730,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDdyWHpyNFh1aTVfeFNDTm5RUUh0SVdIeE5oaVlHUnBvVzJXRXNneDA4TGhGWHFlQTBGVXBaMkRfWkk2dGloNkhleXMwRDdPU0s5QXR5ZjRxd3UwNXpqUkI4Xzl4S1FoWWp2bW1Yc0NuZ0Q5MEdXWmxzSFVERWE1cTVxRkdSUEcxZUVpajZkUkRYOE9RYWlrdVctSVNtTFlxTHJwb1JpTmVlTkJlZFlDRkJtYTJqT2Vncy04bE9xeHFsZ01QWlVfY053aGRweTM5OHlN?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-17",
@@ -8044,7 +8764,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOG43MVhmYVc1d0V2ZXlEa1FuQ3RHOEpxU1BXV0tmRUk5NkNwUDB3WTBPRXN2Ml9EZUdaUnpaOWlQdDlCQ3JNYlc5ZWRVRDNud1RnWlFuYXI5YlQyaTdueVREQmhxQ3gtRGtSRVRNeXZ0TWN1M19UUVFCTm8ySkJqZF90Z3dJSTQtS25qRVZMMEtBVWN3ZGJHSDYxVk1rUlhCU25SbU9Gek5nM2ExVEdXeGZYenNKemdtMlJkaUVHakFMUE8zNkpTZ0JHU1gzVUs4VnBsV3lRWQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-08",
@@ -8074,7 +8798,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFhpYjJ5bjdCYmpTc2txZi1SU1BQeTN0ZzlfTWt5ZG5FZ2xwdDBrWkowQ3BOckpaTmdnU0pNcTdsa2ZzTU1RSmJDUHYwWF9Sek11QVJqYnkzTUw2bHBjU1FLd3FxZjF0bnFEWTRLdC1sT3dVaG5Oa2xUVXgwMFJyNmJWaU5LYmpZX3Rkd2dJYnVTVkJuRHphdjJHUi1YQ1hLS2pvT09YeWdCcVU?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-17",
@@ -8106,7 +8834,11 @@
    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajlxMnAteTNQMGxTWEduRTQxci1LekJpaFE4UHZfUDBMVVBaY1JiNmE2Mm4tckxORmdyOFFVal84bVlldEdrdmE5TzVVV3FlNGxMZEhpQVlrLXBHcjBaLU5vYTRtMDFhUFJpa1M4bnc0N2dVckZkbnFORGJWRjJaT2t3eHFZczQxMGs4c3VWTmdHeWlEVVUzb2xvTWhsdF9ta20yU3BvMG1ySkNRSUplRzRQRW1jY1hNekJwd2tWYnMtbERfUkE?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-25",
@@ -8136,7 +8868,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1VXc0hvN0dQWFB3MG9ndExlLXRVbUZWZnJoQ2RSYUlNNWFqZFFQX1JnTTJJckJINlBQNnJOTXNfSjZXMGZhMmZRWGRGeTB6T3NtNFFMZEktOFBpNDJMc3ozZXdwSEpXWURHenRXZTV4UVRiQzJ1MlY2RS00d3hFUlhyejVyV1dpNTBsbUoyWk5EQURVWElYN1FGMnRXdUcxQzdOWVJzZ18zaHc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-29",
@@ -8166,7 +8902,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGtSd2MyV2ZFdmxLdzNiTHFDLVdYdnhGcG9WbXYxZVhHaEstMVFyb0FOWmRMMkZPZUkxUG53RVd6ZUptQWZZNjRaYU1IWnNyaGk3d2lBczJES0xuWDI4WkdVQzByRDVDUmtkLTNYWG9mc2ppNDZURVVBQjEwOEdVZWlOeV9SbFdqM1BSSUptTFlrMTJGcFhPdEdB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-10",
@@ -8196,7 +8936,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkRlSU5HNHJzNXRGckt4UEhXUnNOQ1l6a3F0Rm5oMTNuTE85YmRmdnlCV1ZHVWlOSGR6VnpJemhhNTd2cHRac2wyYmlVU1BWV2gwRzE4U09sbVFGUzFtYUk2aFVYNXBOcy1WSWduUHNWc3BfLUg3SmdjTk82bnd3Y1NITDZ0MHc0clJya2Y5UURRZHBVbURUWUxpOTJCR1IyMWNNb0RHT1oyeGVNZXFMWGNXRkNTcU1IeHFlZDRmcERUa2hDV2xCMm1R?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-28",
@@ -8226,7 +8970,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVl9Wb3pJc0xUXzFQSkdRU3hmWURiNEw1S2dwTU9ORTBkX2pmWmpSc1ZXSlgzMEpHMUlLX1hQV0FjdnJiWXVOZ0UxcUdrUkFZU25jXzJKUmdKd1lycTVYQm83aDRhaFBJSGtRRS1jTGJua3dVQ1JxazRqa1pxdTVObXJKdFlfazdkVHJaTXZ6YXM1MWgyZmlKVFAtOXcxUmdHRnpZRFJMYmstdmFrZXZn?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-10",
@@ -8256,7 +9004,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1p6WndiT2pWVUxVaXVnWWdhaUVELTduYXEzc3ROYkNRM3oxdGloc0FsTmsza19kdXFvdXVIbHdpM21sd25CUWZNWXM3ek52S1g4YnV3dlRNaVdGd3RrRHBNTDg0MW5rX1VSRlJuVXpkV0tLXzFxNFBsaEJ6UE9OSWFyQTdZd1RDRnRCV09wcU81MFh3N1BDR3NGaG5nMTA4aXI0M3I5N1BpLTE3VkdEYk5leU5sYmRpN0t2NlNhR1FlcEVj?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-02",
@@ -8289,7 +9041,11 @@
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEd4OXZDS2ZhcHl2elZFRFVmdDVWZ2sxNVJvXzhmSVRyTEwxY2lEUld5cGVrVkM4Y3BRSzBoN0Y4MEUyQ1FjNld2dmtIRlRIbUk1a1hUdzFZZDAwTzh2UzFNSE1QaHpBVUcxNXdHTlRyRi0tUnRoaEhyWnBpOG83Y0VvUlhsZjVCLThKSXdnT0xrMFNuWmZQT2E3SXZ2Y0VDUy1rUi1CRS1hUnhBRm1yVFpFXzJ5d25nbE5sRVV2bnk0X2c?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-15",
@@ -8321,7 +9077,11 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbk0wNUl6LTl1VXRYdERmSnMzOTE2dWJObk82SDU0TEg2SVphMm15U01vU3JaRkNhRUltTWpZTjR4QWFkQjIxMnYzS0V2M21TRHA2RVV2ZHhBcW5QTy1PR21CU2dOdGREX2VJQ0twRjVENVlJRVUxTC00SDV5VFVhak9hbGFEY3RRTmZ4YU9lYnc4QjlWcElFMzJTWVNXOGtRQXZ0Z0Zia3RYckhqLWUtM29pX1l3cFF6OVE?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-29",
@@ -8353,7 +9113,11 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHpCcHpyMmk0dk9hU3o2RVEzSXZIUnFVQ0Z6UWFwZXB2bGpESU56R3pTcXI3ei02bC1hTHJHN1Z4bFQ5cmFRMlFSWnpubXJ2WDdSd0lreXMtUFo1Um9aOFlLVHJ3NkdmTWNnMlNvMlRYX3RlbksydlB2TmFxQlFqcFc0WEhsNFdpQ1FfMmlVUzM0OG1XSHMtLWhKTy1mU3lIV0xrT01WdUJtRkZhVEI5TmVib3JaWnZxOS03Q29BNkZZOVphdHpoRF9B?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-04",
@@ -8387,7 +9151,11 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMXNidEYtRmNyNktXR2NqRjBkSTl3aDB1STROLTFCNktjeUVlVEJxMkI1OUt6UHc5RDVxUDJWakVjMWptcEVUT2JJUFFjdDRST25ldmh1ZjdmUTJhT3VNUGFWVk5wNVc5bU1rQ2twR2tBTlNEZTVOWVVWYy1zeXBrYUdaSXhVemxPenZmTHpnb29ZcThoTzlad001b3Q5YklrcGhOZXFLZDJ4RVM2V0E?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-03",
@@ -8417,7 +9185,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFphMmRaWkV4QlJHbFloZkdRX2c4dU5ueXpCamxUMHVLQzFqRGx0YUM0Y05ZdXNqRDlrd3dTT3RFRTh5bkRickgwYU1mWndPRXdOUm1DYmM0WUNiVU8wNF8xaTdDSGFkMXM5TGxfOERPWWpiZlJSZWlXNm1Oc045WGY3eUpJby1TOXZiTjFEQW5ubDRKSlpQSi02WFhJYUp3cHRnQ1Y3NjBWLUZVYjhKZU1aV1Q0WFhxQnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-01",
@@ -8447,7 +9219,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNjVOanpHSXF4aU1oWTkzLXl5dWNlaXN6dVRhVy1aNnlVck5YMnA0bW1FWDNRenYzYjhHQ0VIeGd0WlVINWc2bXBLWHR4bE9jSE5wZG9DaTFURm1aenRGWURZWklsa1A4V3lVR1RORjB0MVpYemxJSFpiWk5uWFBQbVZ3bGZhMVROU2kxTE80ZEU1amNwQnpEUFVMY3pZdjN4Z3FBX1M0MS1JM3ZHWWtfcjhiTlMtQ1BhbGVGT3J1Q1lFRzBILWZUd3h4NXNMM0hKWGp2eTZR?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-16",
@@ -8477,7 +9253,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGVraHlkYXdPYm1UbnV4d2dGclFtSlRpRTZ5WVlBMEdPN29SZTJrdDgxdlFWTDJTYzRKeWRjdnNoTlNpSVpDWnRVbFh3dmw3alVwQ0xkOWdNZ0dmUXdvaU8tVzlaOGg3b0R0LWVxal8wY1NTcmJhNHllRjdsbFlKQ004RFF4Z3l6UUNRNFhFay13VFpQenFKT2hYVGZvd181aWVIQlpNNzdYZjVpNWZz?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-25",
@@ -8507,7 +9287,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEtsdlJObTJyU2x1Qm9LNExka0xyTVZ3aUlMMVF3RUVBR3pNdjh6YWpzVlVZQk9pMlNKM2lvaHhBUDl1Vy1xdTdldWh1aFJueHU5S29fMDI3NkpFTUxCTlJzVnJWeHd6N0M5TlZveVB2MklRWnJKUl9mUUxIU2d0STlKSmxfdnVmaHB5SUlHX21pel9MdHZUcUF4TTB3UUZvR3hxNw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-23",
@@ -8537,7 +9321,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGRlcUZLaEpuNkJvZGhlZFN3dFVxaXJkQms4dEpNWXVKZHdFNUVPaTh1SlREeVFLT0pUOTRXR0Z6cEZiYlkzQ1F6Q1pkTkVUQ3RHLXFtaTA3SThuRENWakdxNmo3bkFOdE1ZazJDQ3pmMXJJaVhQMDVkb1B2amhJeWZhNzlmaE1ERFpQaVh4cTF2TjEzbnEzTmxSQzdFczNKTGJkU2Z4SDk4bzFpWGZKTg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-03",
@@ -8687,7 +9475,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOellfbWkwTER4Q3MteVNBTDBMX0FEaFBWcUk3OFBVVE9qSEVQVmpxdWx4WHVlZ0k4Mi1SRHBUcDg1U2pBMWVTZzJ5UElqOWhZbFg5QlJDLTJtOE1ETklnZjNkUmdfTkhiRW1rS2txU2hHOFpSMXBpQWx1azlmRFVjMGtDeVFuVW5UVko4azREV0NBdGRFdGFZTnNGNVhfQ2pCX2dveTVDRVBqLWNMdXY4?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-06",
@@ -8807,7 +9599,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2I5aVUzZlJxTXdSTEhkUU5OdzFVWlNtQU8xbEJkUC1RZklEa0JpZnl3TktsVjMxME1wZ0VXUWRCQVZsRnBMRHdON2ZsUUVTR253ZTRVdTNSWmRKQ2x4VHFvc2hOY1ZSZndRUkxSOTZLalNvaDV1V0phLW1wdmhuS2k0SjZTWlBSM0JIbUh5M0wwbm8zaTlTallXOXdzekY2Wk02bEl6cVoxQkt5?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-31",
@@ -8837,7 +9633,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDJDaDFDdk1QTTJOQXlmc2FtbTVxR05kLThCOTBvX0owWndEb3hsV1dfRDZ6T29lU0JDRkRMNEotb3JtanJtT0Nnek9uNnJraUl2MzZqVk92S1dJUEUxcFZaZmxfUURhZkdhR3lqZEw0VnJ1Y0ZsYjZQY1ZKNGVZUEh4ZE1VMV9ndTNmbWdBOFNCUmpJNzB3bmJMV28xdUJ4eG9ITER4ZEl3a0tS?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-13",
@@ -9024,7 +9824,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWC1EVWxMMkpqdlVKaG9MTXdpT0xGX01LalpRN0Q4OFY4ZWFpcDdrSFF6N0RiMllXOU13ZjBUbEt3T2NaUTZJOHVhRXZOdUVucjVTcGlLeWl6WXFyRTFvcl9YUlJodXppbFF4dFVlZ2pFVEFRU1k4VWVmdXVacGFRMDhSQ2E5SEtzc0V2MGphZTR3cVppVEE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-25",
@@ -9058,7 +9862,11 @@
    "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-21",
@@ -9118,7 +9926,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVJKWm9vb3dqUFpaZ1h3MDBxcGZ1Y19aVlNOYTl0ZXF3cVpMbFN4NmRmTmVGbmlMX1ZyZDQ3MVl1S2RDQktmWDFjNUtuQ0Vzc2xZbFVaM2ZlZjBPUTVxbE0tUjFGcHpiOEZaLTlkRkhfcFVtV2J3NHlhUnFybnJoVHQzWFhwNDFNcnpQMmx5aDV2UlpnT0R5ZjRxRDI4VHhvMnZzTkNGYVhrcE14UzhSTWFfcGsyZTdId3FzbWl1SWs?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-05",
@@ -9369,7 +10181,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdU05YnpZcVBpVDRBTDB2R0ZQMU1LTEM0c2t2a21vN1dIcHZaRkdXZVY3NjlYc3BLa1ZGeE5scVRINTVUb2NQbHJHdElSTzVEQmdQTkhCNU52NEQ4RUpBcHNzMHZBaWd0dXlmekhJTGNSeUZ6MVllNVA2N09oZGNaNGF2eWdRdXREeHotc2RUdUtCYjQwc3F6dXh5eGVySlNKWGliZzJTeUVhTFJwZGlFLTBDcFRESGhGZmFLVTgtVWl2bW1ZUkROSWU3dG8?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-25",
@@ -9399,7 +10215,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUEVMNmhTX3kyckpVd1RsZ2loWGhTaVV6SG1OX0hDbkozdllBaTRRQTFRT013NzNaXzFkVEllc0ZPdmRWbFlZckNReG1UX2xsYUR4WmFWcm5iWG9pTnI1VXNiZ2RiZ1V1ZzU1UjFOZm5tUkh4SEhjdlBQeUdncnM5TkdteVVYZnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Needs review",
+  "verified_by": "OpenRouter, Gemini (headline only)",
+  "disputed": "country?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-06",
@@ -9800,7 +10620,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdm5ZYmtDUFpXTWVBd1BfSWxJbEwtbHdsdHdQLU5zZ2lvQ05mZnNYNW1OWnJZXzE3dDR2dzNvZXdta0xRNmZ1NVpwYkowVy1scmpKTHpad0VPVXdINjluS0ZvRW5OX0swel9FRkRtcnk0NzN6eGg1Tjh2Y2NwZ3ZnY0ZSVERNSnRJMEFrQzZHSmNUbXZRa3ZSUGVRdTFPYm56cTA3TUpvRzVWeV81VXpjNlREcUVrdnBZWTlpS0MwMlg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-20",
@@ -10534,7 +11358,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlNtUHpSZ0l6MG4yM05xWUpGbU1EUURzdXJCZXg4aE1ST1BqZzBSSVN5Y0Z3cnZBZHJrNHZyVzhqOXRhMzkyWTBhYjhxbkpvYnNEX0RNbWcxVHpORlZrbjFYbWlZMFNuUy1IZDcxa194Yi0zNDJLY3RpcmJ6b0lidGZHUHBmUkQzZ3VsVVdEaV85WGJCaVg5eU51blJhb0Fidl92MmtMTXNVYkRtV3RlMXdCVWxqa3J4aTU4WmNUMS1TajAzVXZEemVxbnA5MmM?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-24",
@@ -10564,7 +11392,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR3dzaVlVTHRvZXdzaGFxN3VMSG1qQWdaLW9JSkdEZFFiWk5HUDFGZXY0UFFfUWFGTV9lUnlkTE1JUVlJcTRleWlmZklDLVc4aDJSNjdqd3M3X2J5dTdZa3h1d0FZVzhkUTUxbk5wZzg0TGZnVVV1eVhaVnRQWExlU1ppbUNZc3ZCSEZ3UGt3R0lpVHViZXlzTGgtWDNiQ3JLak5iTVpKMlZxVnRKMkpaa3FRS1VvTE0?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-08",
@@ -10594,7 +11426,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUQ3bjZBSk1vbTcwdXFROHVoeWxRTkgxUnNDRWdvVW9MM2FlOExzcGlGbE9mWUZRcnNaSDlHV3cyeW1na2UyVHdhMDBlUUFsQzBuZWowclk3aXVEZFZSZW5vNjVZMmxGcnpzcnVDVE45dHM2WlpnSlRTRmU0c29uYUZ3SXBIS3laV0FySHNHWlkyVS00ZFpKVDctVXJidlhhamg5aXlNclBqS2VUMHIxLVBYaXFhUlE?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-14",
@@ -10624,7 +11460,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDdyWHpyNFh1aTVfeFNDTm5RUUh0SVdIeE5oaVlHUnBvVzJXRXNneDA4TGhGWHFlQTBGVXBaMkRfWkk2dGloNkhleXMwRDdPU0s5QXR5ZjRxd3UwNXpqUkI4Xzl4S1FoWWp2bW1Yc0NuZ0Q5MEdXWmxzSFVERWE1cTVxRkdSUEcxZUVpajZkUkRYOE9RYWlrdVctSVNtTFlxTHJwb1JpTmVlTkJlZFlDRkJtYTJqT2Vncy04bE9xeHFsZ01QWlVfY053aGRweTM5OHlN?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-22",
@@ -10656,7 +11496,11 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWG14dWJlUmhEOWM1V1ZjN1RFYVhjLV9ldktJZVE1MDZQNzRjdkJqc21yTTNyMWRkM3FFUFJxZHpuaEpBSjl1aHpLUGNiNkFTR1Nsa2NoNERJU2pCTzN5NVB3M1l1Ry1ZSE1teG9iWnJJNjE2QXhqelBJOFdXcjF0RkZsR3ZkYk9NdlhnWU5fMm5lcE95T284ZUp0U21mbmZKWmt4RHRrcWVfNi1ZMWRUZ2VHNlJKSG9RNmc?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-28",
@@ -10686,7 +11530,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU2x2YnNoMW5iUHlYMUp5WDNPZm1vZXRvcXRrY0Jnck93Z2s1N3Jhd3BURWdGTWxQWWZKNUVON2JZZzYyTS1pV3AxVHRRa25ZNzk1d2xmQWE1R0lxR2ROY0xjWmlZcjlZVkZ2YlF6bGdpVTNhOGdoZ3pmenFsN3RMcGxFalVCSzVRRmgySXk5VVRQamhscFNyLTlxbDRRS040VFZkVmJKRDBmWVpT?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-21",
@@ -10716,7 +11564,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcU1QQTJfVU1GNkRPZEd3Z1U2ZzhidTJQTHhKVnpLNDNRQWFYVUs3ay13UkMzU0VrZ3VRNV9OOTh3b3ZzbFVKeEZvQXNFblVWdC1RbjlVQTZpUmt2RlQ3OGs3dGMzcEw0N3JQenJib2JTXzhGcHp4WENNR1JpMkhyZzZlaGFZbG13VFdMUVVTM09HV29uVVd2bHdRSHlvQ3R4TVJmMkthQ1U5WElQbVotVjEzdzJoRFRBTEZUYUVLU3lkb0FIcVItR29UOA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-15",
@@ -10746,7 +11598,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWtEQmlFY290dHN1R19uT0dfQkdPRTZUaHF4VEZoUU9rcGtpUXE0clRYa0NwdDdTZWhBcFREWXZQcVU1aDVNdDdPTVNEWUdILWR3UEh1QkxHdzZXOXdkc3FySEFNdFNhVmZKWjVoZE9RdlZBSUhkd3Z6UjZncW5wRlRJSUFLSnB4SE4yZTJ3ZEoyX3ls?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Needs review",
+  "verified_by": "Groq, OpenRouter (headline only)",
+  "disputed": "mw?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-22",
@@ -10783,7 +11639,11 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmE1NGpYeHV6dkpGVGltdW1CeTdIdnFKQ1JBc0hUUDlIQlc1OG5obkJPTnZ5TUtqRFRCZ0hULU5aYThMMDJEeEJ3UzdtM0tKRnBFNWQwRzc1eUFsdV9QWUk5NEVwWFRMTDFiTVZmZjUxRUhXeUtXYTQwZ3A3V1g0Z0xYeFJ1T2U5dDFwU0dCQUVaXzhMVWplVTZuUFFmak1uWTd6NE45RXFBRW1xOERaTGthRGJJVHp0VVhOUjhmQkE2TnRrRTBV?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-25",
@@ -10813,7 +11673,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0lfSGFPODJBcDNENDN6dGRydUc4S3VjN2VrOXNwUUFoTUdTUGFxTndZYmlud2ZXUlA4aGtXTlNYaHQxUXFWSDcxN1RPNWtGdkNla2R3ckx3SmlkZDNBTDRSMmRvbmJCaURqdDE1MHlvLVkwaEQyYjFMMGtjZFhlTEg4cVl0cTBhQlRlTXQtVjQ0bXlmZlpta3ExcjZtZERON25zQjZzN1FVR2FGWWVjNTBlMGp1a1hhbDE5VXNB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-21",
@@ -10843,7 +11707,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVEwLW8yOW9RUV9iNUhoa09rTThPeTVBaTVpZXZBdk1BS0R3V1R1WHVZRF83dlduNVBTc2VxX3AyaXM0dUxxSjNxc1B3SkJ4SXpZNG1KN3JWcnp5SlltWndEdk56Q3dueHJTbUFuUDcwdVoybUZKX1h1NVR3Q3RDdUJnWjFwazZnLTJCTE9NTThmNHFVRVRsYQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-17",
@@ -10873,7 +11741,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZmk5c1pmaFhGZ1d6c1M3TXNWaV9RQV9iQXFHZTBEZ3FHRHJ4STZ3WmZMZFFlVnpjeXVvTjhQOXdrMVlZY05EYVMzYnpQSHBQdHFmR1hDdjF2eENGWWJZeWllemtBNGY4UVNralNLU3dWbGlGa2d6TVBvbXJtdkhvLTRFZHVlMzBGdS1sUld6VDVjLVFkOGxMQU41UlJUbERQN3psVWs5amNqZnRSMk84UV9yLVROc0V1TUt4U2I5VGxmbnNING1waEhqWmk5bDJoS2V5VXo1Z3BuOW9MOU1lQzJIcDRoTndrSXdhM3F4eHg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-07",
@@ -10903,7 +11775,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM3hnVjNXaHE4S0pQU0Yza0FuaFIxTk0yVmpVcWlwWDQ4NFJUMTdwaUdSZkU5TEQxWFJEcklfMktpU2llVU93X1hzbE9zUWZsbjA5aWJLblFVMlZsbE9LOXFsREpNQU9DZTY3RUcxVXRMemVJVnU1QzFheDBHN2xCUTVadXVYYmtmU1RSYUpfWXBPTUU1YUMzazZlNF9VQ3JPcjd2UlZVQzJfR3MyRHpCNEdYMEprVkZKTEtnVFlISzByNk56TUt4TEpweXFDVlJMc0o5cnViQQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-29",
@@ -10933,7 +11809,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGtSd2MyV2ZFdmxLdzNiTHFDLVdYdnhGcG9WbXYxZVhHaEstMVFyb0FOWmRMMkZPZUkxUG53RVd6ZUptQWZZNjRaYU1IWnNyaGk3d2lBczJES0xuWDI4WkdVQzByRDVDUmtkLTNYWG9mc2ppNDZURVVBQjEwOEdVZWlOeV9SbFdqM1BSSUptTFlrMTJGcFhPdEdB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-10",
@@ -10965,7 +11845,11 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTdwZzVlUUp6ZmJRT1JNZjZIYXluNFNNYWl2QjVwb3IxUWdaNHN3dGxSYUZxWkhYMFI2el9KSjNfY2VFVk14ak14MDk4bFQ4bnlHaWlHbmtXV3djakpsa1I1enVSMHRFM01Qc1cxSW9uaUFBMHdCUXdDMVd6YnptMXRwNWI5cEdyTXljN1NycTlrbmVZSWlNZVVybzVHNzYxQjB1MFlzUWhaOGllOTdyZzhHVkJ2Wk5F?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-10",
@@ -10995,7 +11879,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1p6WndiT2pWVUxVaXVnWWdhaUVELTduYXEzc3ROYkNRM3oxdGloc0FsTmsza19kdXFvdXVIbHdpM21sd25CUWZNWXM3ek52S1g4YnV3dlRNaVdGd3RrRHBNTDg0MW5rX1VSRlJuVXpkV0tLXzFxNFBsaEJ6UE9OSWFyQTdZd1RDRnRCV09wcU81MFh3N1BDR3NGaG5nMTA4aXI0M3I5N1BpLTE3VkdEYk5leU5sYmRpN0t2NlNhR1FlcEVj?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-11",
@@ -11025,7 +11913,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlLMUZkeW1oamNvR0s3YnE2OVU1WVJmeUVuVGtFN0oxMXFDWldJOHllYjJ4djRwOUJHMGM3R1lBS0pKOUE0OXFuLXdIQVhlVGFCVW4wWVlPUUhHNjMxQXlsU1dHSkRCdEpxWUh1d2ZMNlJobmg3bjhkWG5TY2VwcEpVLVBYVTZmYXdKdDVvWDNBSDBEcmN5VUVnRXBjTGtweVphWTFNWUtUZEZuRGxCVl9GcHhFUQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-03",
@@ -11055,7 +11947,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFphMmRaWkV4QlJHbFloZkdRX2c4dU5ueXpCamxUMHVLQzFqRGx0YUM0Y05ZdXNqRDlrd3dTT3RFRTh5bkRickgwYU1mWndPRXdOUm1DYmM0WUNiVU8wNF8xaTdDSGFkMXM5TGxfOERPWWpiZlJSZWlXNm1Oc045WGY3eUpJby1TOXZiTjFEQW5ubDRKSlpQSi02WFhJYUp3cHRnQ1Y3NjBWLUZVYjhKZU1aV1Q0WFhxQnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-17",
@@ -11085,7 +11981,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0o5ZTFnVXN3Wl9ZRHhWOUUwNjVQaG1vWDlIRGtuRi1pZmt5N2FyeDc3dmpQWUlQZEV3NzBrZHFDMFNuaFFCa3hjVGdyVGlIdE1QV3dFS2xqdlA2SjJsbXlRQlJvNmxkYlcyRUtYa0FTMUpnQURNSGVUcnNCekZmYWptdTNya2tmSF95RFBn?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-23",
@@ -11115,7 +12015,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQVlnZVJ2Zzk5ZDJMYmhTV2FfdjZHN28tWXE3N04wLUN2WjNDbGZRX01hc3loS0QtZFNWakF0bmQ5ZFJoUFI1eEpxWk01Um9WVzlkOC1ZaWY2cGYxYjAwSzNobFVJbHYzRkt3MVQ3dzdiamRlVndWX19lWF9iY2lpUlR5b3Vyb0l1eHQwbkdudzhjaUpza0d2cUYwQzJRUU4wZjJ2UUJUMEVORTVLTXp1NndzVHFOdWszSGlyNURtRGp5aVFDTTNnbQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-14",
@@ -11145,7 +12049,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTdwZzVlUUp6ZmJRT1JNZjZIYXluNFNNYWl2QjVwb3IxUWdaNHN3dGxSYUZxWkhYMFI2el9KSjNfY2VFVk14ak14MDk4bFQ4bnlHaWlHbmtXV3djakpsa1I1enVSMHRFM01Qc1cxSW9uaUFBMHdCUXdDMVd6YnptMXRwNWI5cEdyTXljN1NycTlrbmVZSWlNZVVybzVHNzYxQjB1MFlzUWhaOGllOTdyZzhHVkJ2Wk5F?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-04",
@@ -11175,7 +12083,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkJHV0lYZWdJLW5lek1mRjAtamtpWGlaRE1FNzhkbXEzTnp0ZDlHcm1OT2NMbTF0d1hpMldmbnY3SUdCSllFeTFmbk15bnAwMm9qZnBkZ2tTUzUyZkxVTnZzYm5pTEkxc0d5VGUzMjE2Y3Y4dmRYSkVOd0xMYnc5RVAzc1VfbE9mR2Y1d0ZvZVBRQUFvbnZQMkpfSjBrTnBsYURKRjlNQUFUaHE3aDNnZw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-16",
@@ -11207,7 +12119,11 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaTk5YmFaZXdPVDlhYndRbDF4R0lFVEVLSFltdHl2UEoxUklRUW9pNlhDVGZvQWVYSV95aGdKUkJ5d05KSE1YUHEyTzRGblpTeC1Id0pTdTBVaG5jY1o1UWdjZmJuV1NvcjNoSTNEQmp1bUZkTEtxYWw0dVNtNzMzcmFoQWpBYzltdVZyZm9fSnJia0ROcE9CdzlOTmllVl9SeE1hcDNkRnlHX0xHQ1IwRk44TjdVRnNQSnNRTk1FaEVSYi1La1BN?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-08",
@@ -11237,7 +12153,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSF9qNnJxVkNaRFVBZWhZcEhSTVgzSWNYTVh5bUNBTGxITHNEcC1Ld2JobXloS05WSERlNWc1aWNDV3R4TkxBOFdWZjUwREp2ZzZWRV83Z2JnZjhhMk0xelB2NVdjOEVrOERNVnVucTVZdUJiMmFicG5ta2h2ZF9UVWtLeHZGVjVPZFNqM1hqOFdLNW9LQmczOUI1ZUF0WkxkdUlMMUZqcVZUS3ZJbHJ5Mmlpbw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-23",
@@ -11267,7 +12187,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlpMai1NSkc3aUR4a1VDcHU4eGJWOEw0MXhyeV9hLTRFME9GMl9FSW9xLW1DSDhDcFRIOWpPcGo5STlMM3VPVmVlSW9uVHRidlc0eVN0TTE3SFN2MVJsdmlNN3hDUUdpWHNJc1lmZEVzSDduYzkyUzlzZ1F2S0lMVGdac1B3WlJSbUNGUXR4U2NJeTVqcDVPdA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-23",
@@ -11297,7 +12221,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGRlcUZLaEpuNkJvZGhlZFN3dFVxaXJkQms4dEpNWXVKZHdFNUVPaTh1SlREeVFLT0pUOTRXR0Z6cEZiYlkzQ1F6Q1pkTkVUQ3RHLXFtaTA3SThuRENWakdxNmo3bkFOdE1ZazJDQ3pmMXJJaVhQMDVkb1B2amhJeWZhNzlmaE1ERFpQaVh4cTF2TjEzbnEzTmxSQzdFczNKTGJkU2Z4SDk4bzFpWGZKTg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-03",
@@ -11357,7 +12285,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOellfbWkwTER4Q3MteVNBTDBMX0FEaFBWcUk3OFBVVE9qSEVQVmpxdWx4WHVlZ0k4Mi1SRHBUcDg1U2pBMWVTZzJ5UElqOWhZbFg5QlJDLTJtOE1ETklnZjNkUmdfTkhiRW1rS2txU2hHOFpSMXBpQWx1azlmRFVjMGtDeVFuVW5UVko4azREV0NBdGRFdGFZTnNGNVhfQ2pCX2dveTVDRVBqLWNMdXY4?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-20",
@@ -11933,7 +12865,11 @@
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmhuYlJocE5OR2ZkeDN4X2o2bmZ6QVhlM1I3UFQzMGViUHZmX1Z6dzBoSC1XcTMtSHgwVVJQcXc4X0dyVjZkeVJ5MWNCdTh5Qy1NalJueU9yVzBMMENjRUVyVG9acHZyWHpkcWpXeGhLRTZ5ZTd3SDd5MHREZXA3MnhUTjBvanZWMlZMY1Z0UlJkNWFTY1lmNDlST3hXaW12VE9Cdi1mbkZIRDVlN3M0Q2pWTWI2Q084Tm80bkJhaDRMUHA3?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-25",
@@ -11963,7 +12899,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0lfSGFPODJBcDNENDN6dGRydUc4S3VjN2VrOXNwUUFoTUdTUGFxTndZYmlud2ZXUlA4aGtXTlNYaHQxUXFWSDcxN1RPNWtGdkNla2R3ckx3SmlkZDNBTDRSMmRvbmJCaURqdDE1MHlvLVkwaEQyYjFMMGtjZFhlTEg4cVl0cTBhQlRlTXQtVjQ0bXlmZlpta3ExcjZtZERON25zQjZzN1FVR2FGWWVjNTBlMGp1a1hhbDE5VXNB?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-21",
@@ -11993,7 +12933,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVEwLW8yOW9RUV9iNUhoa09rTThPeTVBaTVpZXZBdk1BS0R3V1R1WHVZRF83dlduNVBTc2VxX3AyaXM0dUxxSjNxc1B3SkJ4SXpZNG1KN3JWcnp5SlltWndEdk56Q3dueHJTbUFuUDcwdVoybUZKX1h1NVR3Q3RDdUJnWjFwazZnLTJCTE9NTThmNHFVRVRsYQ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-17",
@@ -12023,7 +12967,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZmk5c1pmaFhGZ1d6c1M3TXNWaV9RQV9iQXFHZTBEZ3FHRHJ4STZ3WmZMZFFlVnpjeXVvTjhQOXdrMVlZY05EYVMzYnpQSHBQdHFmR1hDdjF2eENGWWJZeWllemtBNGY4UVNralNLU3dWbGlGa2d6TVBvbXJtdkhvLTRFZHVlMzBGdS1sUld6VDVjLVFkOGxMQU41UlJUbERQN3psVWs5amNqZnRSMk84UV9yLVROc0V1TUt4U2I5VGxmbnNING1waEhqWmk5bDJoS2V5VXo1Z3BuOW9MOU1lQzJIcDRoTndrSXdhM3F4eHg?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-25",
@@ -12053,7 +13001,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1VXc0hvN0dQWFB3MG9ndExlLXRVbUZWZnJoQ2RSYUlNNWFqZFFQX1JnTTJJckJINlBQNnJOTXNfSjZXMGZhMmZRWGRGeTB6T3NtNFFMZEktOFBpNDJMc3ozZXdwSEpXWURHenRXZTV4UVRiQzJ1MlY2RS00d3hFUlhyejVyV1dpNTBsbUoyWk5EQURVWElYN1FGMnRXdUcxQzdOWVJzZ18zaHc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-28",
@@ -12083,7 +13035,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVl9Wb3pJc0xUXzFQSkdRU3hmWURiNEw1S2dwTU9ORTBkX2pmWmpSc1ZXSlgzMEpHMUlLX1hQV0FjdnJiWXVOZ0UxcUdrUkFZU25jXzJKUmdKd1lycTVYQm83aDRhaFBJSGtRRS1jTGJua3dVQ1JxazRqa1pxdTVObXJKdFlfazdkVHJaTXZ6YXM1MWgyZmlKVFAtOXcxUmdHRnpZRFJMYmstdmFrZXZn?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-22",
@@ -12113,7 +13069,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmE1NGpYeHV6dkpGVGltdW1CeTdIdnFKQ1JBc0hUUDlIQlc1OG5obkJPTnZ5TUtqRFRCZ0hULU5aYThMMDJEeEJ3UzdtM0tKRnBFNWQwRzc1eUFsdV9QWUk5NEVwWFRMTDFiTVZmZjUxRUhXeUtXYTQwZ3A3V1g0Z0xYeFJ1T2U5dDFwU0dCQUVaXzhMVWplVTZuUFFmak1uWTd6NE45RXFBRW1xOERaTGthRGJJVHp0VVhOUjhmQkE2TnRrRTBV?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-03",
@@ -12143,7 +13103,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFphMmRaWkV4QlJHbFloZkdRX2c4dU5ueXpCamxUMHVLQzFqRGx0YUM0Y05ZdXNqRDlrd3dTT3RFRTh5bkRickgwYU1mWndPRXdOUm1DYmM0WUNiVU8wNF8xaTdDSGFkMXM5TGxfOERPWWpiZlJSZWlXNm1Oc045WGY3eUpJby1TOXZiTjFEQW5ubDRKSlpQSi02WFhJYUp3cHRnQ1Y3NjBWLUZVYjhKZU1aV1Q0WFhxQnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-23",
@@ -12177,7 +13141,11 @@
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0FsVUhmVDk4WGtQZDdraF9OR2F2QkRwdFoyS2NRZUNYckFsbFAzQWhtVFRzOHlqXzhqcUt4UHhlckV6QVNtX0NjUWk4YlktVVFwR0xGWVR3dzBKbER4a19mZTdPLVZmaU5NYk80SG5yRHlfYjZnMlpSc3V3RkxFQmFlTEVFYm13eFhyVEYtX1drZUNaWVBGaTd4cFFkUWFMMkVnSExNOHZpYkVvSGZuOW9JTVF1cWFsckl4VGpR?oc=5"
   ],
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Not confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-09-04",
@@ -12207,7 +13175,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkJHV0lYZWdJLW5lek1mRjAtamtpWGlaRE1FNzhkbXEzTnp0ZDlHcm1OT2NMbTF0d1hpMldmbnY3SUdCSllFeTFmbk15bnAwMm9qZnBkZ2tTUzUyZkxVTnZzYm5pTEkxc0d5VGUzMjE2Y3Y4dmRYSkVOd0xMYnc5RVAzc1VfbE9mR2Y1d0ZvZVBRQUFvbnZQMkpfSjBrTnBsYURKRjlNQUFUaHE3aDNnZw?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-10",
@@ -12329,7 +13301,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGRVMVJfRkRSSzZHRTZtcjE2ZWs1d0dyalRsNWI4RGxEalp5d2hZaFlocE80MWRjZDZ2MDlET0xIalR5MUNJS0NHUzR3aThJS21md25jSFdBN0FFRzRXOW5QenhYclRmSndwaEZqR2QwNDNpcjRUaHlxdGREYUFQSlZtY2FpajBEUUdRQU44eDA0ZFNiazlkeEgwR3pHVXpJd2tZ?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-21",
@@ -12389,7 +13365,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFFHLTkwRERpQWxTUnRpMDdycGdaUzd1RThUcjREME5od3c3dmF4X2NEZFZWM0xuclRCbTNXQTNGdjNGRzZNS0FJd3MtLUsyNkM4dFBsQjR4aHl6VzI5cGFJdGpQT2xaMzFMVzh6TUxoMGpUamtKdll2eGpVaFFuX1dLZzZkUFF1M255WlVZTF9GUjN4T1FTNndqNA?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-24",
@@ -12419,7 +13399,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWYyQXd0VTN5NnFVVUFGMkN3QmltYlBsak85X0g3WkliNGxmNlFxRWlDOXVkYktFaDBQV1ZMNk1YbkRGdjVpbFJja1ozWTZlOFFPU0VzZEgyS3BoVG8tSFlvRGVZM2MtY3RqRjNXVndBMGxVZVc4Vzc5MjJpR1NiUWE2V2pVczdLcG1wU3VEeEZLaE16dVM0QUNQQUptSkhheDdfbWRNSV80cTdJaGRRamV5VEV0RGs?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-25",
@@ -12449,7 +13433,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVJKWm9vb3dqUFpaZ1h3MDBxcGZ1Y19aVlNOYTl0ZXF3cVpMbFN4NmRmTmVGbmlMX1ZyZDQ3MVl1S2RDQktmWDFjNUtuQ0Vzc2xZbFVaM2ZlZjBPUTVxbE0tUjFGcHpiOEZaLTlkRkhfcFVtV2J3NHlhUnFybnJoVHQzWFhwNDFNcnpQMmx5aDV2UlpnT0R5ZjRxRDI4VHhvMnZzTkNGYVhrcE14UzhSTWFfcGsyZTdId3FzbWl1SWs?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "OpenRouter (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-24",
@@ -12479,7 +13467,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkNzYlRlMWw2cXFpMndfWmpfZ01JTDNzeE1pMmpST3FBTFNRM1JBVXBZNzB0ZlEwVVhtbG1KX3lTYXVRVV83MjNaOWZybUY0STdpdWVGV1JrM3VOOUUtRXM4amdwbWNMWVNnaWNjeGNVM3pHMVBvVXRMZzZrYm5QWkNUQzNmR2dvYkRLR3pqaHgwS00?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Partly confirmed",
+  "verified_by": "Groq (headline only)",
+  "disputed": null,
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-07",
@@ -12542,7 +13534,11 @@
   "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUEVMNmhTX3kyckpVd1RsZ2loWGhTaVV6SG1OX0hDbkozdllBaTRRQTFRT013NzNaXzFkVEllc0ZPdmRWbFlZckNReG1UX2xsYUR4WmFWcm5iWG9pTnI1VXNiZ2RiZ1V1ZzU1UjFOZm5tUkh4SEhjdlBQeUdncnM5TkdteVVYZnc?oc=5",
   "extra_sources": null,
   "enriched": null,
-  "money_checked": null
+  "money_checked": null,
+  "verify_status": "Needs review",
+  "verified_by": "OpenRouter, Gemini (headline only)",
+  "disputed": "country?",
+  "verified_on": "2026-12-31"
  },
  {
   "date_added": "2026-08-06",
