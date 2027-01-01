@@ -36,14 +36,14 @@
  },
  {
   "market": "India",
-  "event": "Bid submission deadline for NLCIL 530 MWh Haryana standalone BESS EPC tender",
+  "event": "Bid submission deadline for NLCIL 530 MWh Haryana standalone BESS project",
   "date": "2027-01-11",
   "type": "Bid deadline",
   "url": "https://powerpeakdigest.com/nlc-india-tenders-265mw-530mwh-bess-haryana/"
  },
  {
   "market": "India",
-  "event": "Bid submission deadline for MPPMCL standalone BESS tender with VGF",
+  "event": "Bid submission deadline for MPPMCL standalone BESS tender",
   "date": "2027-01-20",
   "type": "Bid deadline",
   "url": "https://www.mvapulse.com/madhya-pradesh-issues-bess-tender-with-vgf/"
@@ -65,6 +65,13 @@
  {
   "market": "India",
   "event": "Bid submission deadline for SECI EPC tender for Bihar solar-plus-storage project",
+  "date": "2027-02-04",
+  "type": "Bid deadline",
+  "url": "https://www.mvapulse.com/seci-issues-epc-tender-for-bihar-solar-battery-project/"
+ },
+ {
+  "market": "India",
+  "event": "Bid submission deadline for SECI Bihar solar-plus-storage EPC tender",
   "date": "2027-02-04",
   "type": "Bid deadline",
   "url": "https://www.mvapulse.com/seci-issues-epc-tender-for-bihar-solar-battery-project/"
@@ -105,6 +112,13 @@
   "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
  },
  {
+  "market": "Bangladesh",
+  "event": "Bid submission deadline for BPDB 442 MW solar-plus-storage EPC tender",
+  "date": "2027-02-16",
+  "type": "Bid deadline",
+  "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
+ },
+ {
   "market": "Brasil",
   "event": "Leilão de Transmissão nº 1/2027",
   "date": "2027-04-30",
@@ -133,6 +147,20 @@
   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
  },
  {
+  "market": "Brazil",
+  "event": "Leilão de Transmissão nº 1/2027",
+  "date": "2027-04-30",
+  "type": "Auction",
+  "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
+ },
+ {
+  "market": "Brazil",
+  "event": "Primeiro leilão de transmissão de 2027",
+  "date": "2027-04-30",
+  "type": "Auction",
+  "url": "https://www.infomoney.com.br/economia/aneel-inclui-baterias-no-leilao-de-transmissao-de-2027/"
+ },
+ {
   "market": "Italy",
   "event": "Capacity Market Auction Adjustment",
   "date": "2027-06-30",
@@ -142,6 +170,13 @@
  {
   "market": "Italy",
   "event": "Terna adjustment auction for 2028 Capacity Market",
+  "date": "2027-06-30",
+  "type": "Auction",
+  "url": "https://www.pv-magazine-india.com/2026/12/24/italy-awards-12-gw-of-battery-storage-in-record-capacity-auction/"
+ },
+ {
+  "market": "Italy",
+  "event": "Terna adjustment capacity market auction deadline",
   "date": "2027-06-30",
   "type": "Auction",
   "url": "https://www.pv-magazine-india.com/2026/12/24/italy-awards-12-gw-of-battery-storage-in-record-capacity-auction/"
