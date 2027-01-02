@@ -50,6 +50,13 @@
  },
  {
   "market": "India",
+  "event": "NLC India standalone battery storage project in Haryana bid deadline",
+  "date": "2027-01-11",
+  "type": "Bid deadline",
+  "url": "https://news.metal.com/newscontent/TH5JR6E3542AC4FCTBPCONB6WGGMF5STVPPRQQA-smm-ess-flash-nlc-india-invites-bids-for-standalone-battery-storage-project-in-haryana-deadline-january-11-2027"
+ },
+ {
+  "market": "India",
   "event": "Bid submission deadline for MPPMCL standalone BESS tender with VGF",
   "date": "2027-01-20",
   "type": "Bid deadline",
@@ -119,8 +126,22 @@
   "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
  },
  {
+  "market": "Bangladesh",
+  "event": "BPDB 442 MW solar-plus-storage project bid submission deadline",
+  "date": "2027-02-16",
+  "type": "Bid deadline",
+  "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/"
+ },
+ {
   "market": "Mexico",
   "event": "Registration deadline for strategic storage call",
+  "date": "2027-03-01",
+  "type": "Bid deadline",
+  "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/amrica-latina-acelera-el-almacenamiento-con-bateras-brasil-subasta-en-diciembre-y-mxico-extiende-su---364883"
+ },
+ {
+  "market": "Mexico",
+  "event": "Registration deadline for energy storage projects under SENER strategic call",
   "date": "2027-03-01",
   "type": "Bid deadline",
   "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/amrica-latina-acelera-el-almacenamiento-con-bateras-brasil-subasta-en-diciembre-y-mxico-extiende-su---364883"
@@ -161,6 +182,13 @@
   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
  },
  {
+  "market": "Brazil",
+  "event": "Leilão de Transmissão nº 1/2027 (including battery storage system in Lot 5)",
+  "date": "2027-04-30",
+  "type": "Auction",
+  "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu"
+ },
+ {
   "market": "Italy",
   "event": "Capacity Market Auction Adjustment",
   "date": "2027-06-30",
@@ -173,5 +201,12 @@
   "date": "2027-06-30",
   "type": "Auction",
   "url": "https://www.pv-magazine-india.com/2026/12/24/italy-awards-12-gw-of-battery-storage-in-record-capacity-auction/"
+ },
+ {
+  "market": "Panama",
+  "event": "Panama 100 MW renewable energy with storage tender bid submission deadline",
+  "date": "2027-12-03",
+  "type": "Bid deadline",
+  "url": "https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/"
  }
 ]
